@@ -1,55 +1,28 @@
-/* إدارة المزرعة — service worker */
-const CACHE = "mazra3a-v1";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
-
-self.addEventListener("install", (e) => {
-  e.waitUntil(
-    caches.open(CACHE)
-      .then((c) => c.addAll(ASSETS))
-      .then(() => self.skipWaiting())
-      .catch(() => self.skipWaiting())
-  );
+const CACHE = 'ae-mazra3a-cache-v2';
+const INDEX = new URL('./index.html', self.registration.scope).href;
+const MANIFEST = new URL('./manifest.webmanifest', self.registration.scope).href;
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll([INDEX, MANIFEST])).then(() => self.skipWaiting()));
 });
-
-self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k === 'mazra3a-v1' || (k.startsWith('ae-mazra3a-cache-') && k !== CACHE)).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-
-self.addEventListener("fetch", (e) => {
-  const req = e.request;
-  if (req.method !== "GET") return;
-
-  if (req.mode === "navigate") {
-    e.respondWith(
-      fetch(req)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put("./index.html", copy)).catch(() => {});
-          return res;
-        })
-        .catch(() =>
-          caches.match("./index.html")
-            .then((r) => r || caches.match("./"))
-            .then((r) => r || new Response("offline", { status: 503, headers: { "Content-Type": "text/plain; charset=utf-8" } }))
-        )
-    );
-    return;
+self.addEventListener('fetch', e => {
+  const u = new URL(e.request.url);
+  const root = new URL(self.registration.scope);
+  if (e.request.method !== 'GET' || u.origin !== root.origin) return;
+  if (e.request.mode === 'navigate' && [root.pathname, root.pathname + 'index.html'].includes(u.pathname)) {
+    e.respondWith((async () => {
+      const c = await caches.open(CACHE);
+      try {
+        const r = await fetch(e.request);
+        if (r.ok && r.headers.get('content-type')?.includes('text/html')) await c.put(INDEX, r.clone()).catch(() => {});
+        return r;
+      } catch {
+        return await c.match(INDEX) || new Response('Offline', {status:503});
+      }
+    })());
+  } else if (u.href === MANIFEST) {
+    e.respondWith(fetch(e.request).catch(() => caches.open(CACHE).then(c => c.match(MANIFEST))));
   }
-
-  e.respondWith(
-    caches.match(req).then((hit) => {
-      if (hit) return hit;
-      return fetch(req).then((res) => {
-        if (res && res.status === 200 && new URL(req.url).origin === location.origin) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
-        }
-        return res;
-      });
-    })
-  );
 });
