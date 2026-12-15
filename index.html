@@ -169,6 +169,7 @@ border-inline-start:3px solid var(--gold);margin-top:12px;
 .kv{display:flex;gap:8px;font-size:12px;line-height:1.75;margin-top:5px;color:#46554c}
 .kv .k{color:var(--muted);min-width:66px;flex:0 0 auto;font-weight:600}
 .kv .v{flex:1;font-weight:600;color:#26332c}
+.src{color:#1b5949;font-weight:700;text-decoration:none;border-bottom:1px dotted #7fa89a}
 .note{font-size:11.5px;color:#7a6a3e;background:#fdf8e8;border:1px solid #f0e4c2;border-radius:10px;padding:6px 9px;margin-top:8px;line-height:1.7}
 .ftab{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:var(--shadow);margin-top:4px}
 .ftab .hd,.ftab .rw{display:grid;grid-template-columns:78px 1fr;gap:8px;padding:10px 12px}
@@ -341,7 +342,7 @@ meds: [
 { name: "فيتامينات AD3E + مضاد إجهاد", use: "بعد التحصين أو النقل أو الحر", dose: "1 مل / لتر ماء", route: "ماء الشرب", days: "2–3 أيام", withdraw: "لا يوجد" },
 { name: "أمبروليوم (Amprolium)", use: "الكوكسيديا (إسهال دموي)", dose: "125 مجم / لتر ماء", route: "ماء الشرب", days: "5 أيام", withdraw: "3 أيام" },
 { name: "تولترازوريل 2.5% (بايكوكس)", use: "كوكسيديا — علاج سريع", dose: "1 مل / لتر ماء", route: "ماء الشرب", days: "يومين", withdraw: "8 أيام" },
-{ name: "إنروفلوكساسين 10%", use: "بكتيريا معوية / تنفسية (كولي، مايكوبلازما)", dose: "10 مجم / كجم وزن", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام" },
+{ name: "إنروفلوكساسين 10%", use: "بكتيريا معوية / تنفسية — ممنوع في أمريكا وأوروبا للطيور للأكل", dose: "10 مجم / كجم وزن", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام", s: "fda" },
 { name: "دوكسيسيكلين 50%", use: "التهاب تنفسي (CRD) وكوريزا", dose: "20 مجم / كجم وزن", route: "ماء الشرب", days: "3–5 أيام", withdraw: "7 أيام" },
 { name: "تيلوزين", use: "مايكوبلازما والتهاب الجيوب", dose: "500 مجم / لتر ماء", route: "ماء الشرب", days: "3–5 أيام", withdraw: "5 أيام" },
 { name: "أموكسيسيلين", use: "كولي / عدوى بكتيرية عامة", dose: "15–20 مجم / كجم وزن", route: "ماء الشرب", days: "3–5 أيام", withdraw: "يوم–يومين" },
@@ -398,11 +399,12 @@ rows: [
 ]
 },
 meds: [
-{ name: "ميترونيدازول", use: "الكنكر (تريكومونياسيس) — أشهر مرض في الحمام", dose: "20–25 مجم / كجم", route: "ماء الشرب أو أقراص", days: "5–7 أيام", withdraw: "7 أيام" },
+{ name: "كارنيدازول", use: "الكنكر (تريكومونياسيس) — الدوا المفضل", dose: "20 مجم / كجم", route: "فم — جرعة واحدة", days: "جرعة واحدة", withdraw: "7 أيام", s: "pigeon" },
+{ name: "ميترونيدازول", use: "الكنكر — بديل", dose: "20–25 مجم / كجم", route: "ماء الشرب أو أقراص", days: "5–7 أيام", withdraw: "7 أيام" },
 { name: "ديميتريدازول", use: "الكنكر — بديل", dose: "25–30 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "7 أيام" },
-{ name: "إنروفلوكساسين 10%", use: "سالمونيلا (باراتيفويد) وكولي", dose: "10 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "10 أيام" },
+{ name: "إنروفلوكساسين 10%", use: "سالمونيلا (باراتيفويد) وكولي", dose: "10 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "10 أيام", s: "fda" },
 { name: "دوكسيسيكلين + تيلوزين", use: "التهاب تنفسي / كوريزا", dose: "20 مجم/كجم دوكسي", route: "ماء الشرب", days: "3–5 أيام", withdraw: "7 أيام" },
-{ name: "أمبروليوم", use: "كوكسيديا", dose: "125 مجم / لتر", route: "ماء الشرب", days: "5 أيام", withdraw: "3 أيام" },
+{ name: "أمبروليوم", use: "كوكسيديا", dose: "200 مجم / لتر (0.2%)", route: "ماء الشرب", days: "5 أيام", withdraw: "3 أيام", s: "pigeon" },
 { name: "بيبرازين", use: "الديدان", dose: "100 مجم / كجم", route: "ماء الشرب", days: "يوم واحد، تكرر بعد 10 أيام", withdraw: "4 أيام" },
 { name: "ليفاميزول", use: "ديدان — بديل", dose: "5–7.5 مجم / كجم", route: "ماء الشرب", days: "يوم واحد", withdraw: "7 أيام" },
 { name: "فيتامين AD3E + B مركب", use: "دعم عام وكالسيوم للبياض", dose: "1 مل / لتر", route: "ماء الشرب", days: "3 أيام شهريًا", withdraw: "لا يوجد" }
@@ -457,7 +459,7 @@ meds: [
 { name: "ميترونيدازول", use: "الهيستوموناس (الرأس الأسود) — خطر الرومي الأول", dose: "20–25 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "7 أيام" },
 { name: "تولترازوريل 2.5%", use: "كوكسيديا", dose: "1 مل / لتر", route: "ماء الشرب", days: "يومين", withdraw: "8 أيام" },
 { name: "دوكسيسيكلين", use: "التهاب تنفسي / مايكوبلازما", dose: "20 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "7 أيام" },
-{ name: "إنروفلوكساسين", use: "كولي وسالمونيلا", dose: "10 مجم / كجم", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام" },
+{ name: "إنروفلوكساسين", use: "كولي وسالمونيلا — ممنوع في أمريكا وأوروبا للطيور للأكل", dose: "10 مجم / كجم", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام", s: "fda" },
 { name: "ألبيندازول", use: "الديدان", dose: "10–20 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "7 أيام" },
 { name: "فيتامينات AD3E + سيلينيوم", use: "دعم النمو والعضلات", dose: "1 مل / لتر", route: "ماء الشرب", days: "3 أيام شهريًا", withdraw: "لا يوجد" }
 ],
@@ -508,7 +510,7 @@ rows: [
 meds: [
 { name: "أمبروليوم", use: "كوكسيديا", dose: "125 مجم / لتر", route: "ماء الشرب", days: "5 أيام", withdraw: "3 أيام" },
 { name: "أموكسيسيلين", use: "عدوى بكتيرية / سالمونيلا", dose: "15–20 مجم / كجم", route: "ماء الشرب", days: "3–5 أيام", withdraw: "يوم–يومين" },
-{ name: "إنروفلوكساسين", use: "كولي وتنفسي", dose: "10 مجم / كجم", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام" },
+{ name: "إنروفلوكساسين", use: "كولي وتنفسي — ممنوع في أمريكا وأوروبا للطيور للأكل", dose: "10 مجم / كجم", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام", s: "fda" },
 { name: "فيتامين AD3E", use: "دعم عام وقشرة البيض", dose: "1 مل / لتر", route: "ماء الشرب", days: "3 أيام شهريًا", withdraw: "لا يوجد" },
 { name: "ألبيندازول", use: "الديدان", dose: "10–20 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "7 أيام" }
 ],
@@ -603,7 +605,7 @@ rows: [
 meds: [
 { name: "تولترازوريل", use: "كوكسيديا (أشهر مشكلة في الأرانب)", dose: "7 مجم / كجم", route: "فم / ماء", days: "يومين", withdraw: "8 أيام" },
 { name: "سلفاكينوكسالين", use: "كوكسيديا — بديل", dose: "حسب العلبة (عادة 1 مل / لتر)", route: "ماء الشرب", days: "3–5 أيام", withdraw: "10 أيام" },
-{ name: "إنروفلوكساسين", use: "التهاب تنفسي (بورديتيلا) وأنف دامي", dose: "10 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "10 أيام" },
+{ name: "إنروفلوكساسين", use: "التهاب تنفسي (بورديتيلا) وأنف دامي", dose: "10 مجم / كجم", route: "ماء الشرب", days: "5 أيام", withdraw: "10 أيام", s: "fda" },
 { name: "إيفرمكتين", use: "الجرب (ساركوبتس) وقمل الأذن", dose: "0.2–0.4 مجم / كجم", route: "حقن تحت الجلد", days: "جرعتين بينهم 10 أيام", withdraw: "35 يوم" },
 { name: "ألبيندازول", use: "الديدان", dose: "10 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "7 أيام" },
 { name: "فيتامينات AD3E", use: "دعم عام", dose: "1 مل / لتر", route: "ماء الشرب", days: "3 أيام شهريًا", withdraw: "لا يوجد" }
@@ -656,7 +658,7 @@ rows: [
 },
 meds: [
 { name: "أوكسي تتراسيكلين LA", use: "التهاب رئوي وإسهال", dose: "10–20 مجم / كجم", route: "حقن عضل", days: "جرعة واحدة طويلة أو 3 أيام", withdraw: "28 يوم" },
-{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم" },
+{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم", s: "deworm" },
 { name: "ألبيندازول", use: "الديدان الكبدية والمعوية", dose: "7.5–10 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "14 يوم" },
 { name: "فلونكسين ميجلومين", use: "خافض حرارة ومضاد التهاب", dose: "2.2 مجم / كجم", route: "حقن وريد/عضل", days: "3 أيام", withdraw: "4 أيام (لبن 36 ساعة)" },
 { name: "كالسيوم بوروجلوكونات", use: "الحمى الحلبية (نقص كالسيوم)", dose: "500 مل", route: "وريد ببطء", days: "جرعة واحدة", withdraw: "لا يوجد" },
@@ -711,8 +713,8 @@ rows: [
 ]
 },
 meds: [
-{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم" },
-{ name: "ألبيندازول", use: "الديدان المعوية والكبدية", dose: "5–7.5 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "14 يوم" },
+{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم", s: "deworm" },
+{ name: "ألبيندازول", use: "الديدان المعوية والكبدية", dose: "7.5 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "14 يوم", s: "deworm" },
 { name: "أوكسي تتراسيكلين", use: "التهاب رئوي / إسهال", dose: "10–20 مجم / كجم", route: "حقن عضل", days: "3 أيام", withdraw: "28 يوم" },
 { name: "فلونكسين ميجلومين", use: "خافض حرارة والتهاب", dose: "2.2 مجم / كجم", route: "حقن", days: "3 أيام", withdraw: "4 أيام" },
 { name: "فيتامين AD3E", use: "دعم عام", dose: "2–5 مل", route: "حقن عضل", days: "كل 3 شهور", withdraw: "لا يوجد" },
@@ -764,8 +766,8 @@ rows: [
 ]
 },
 meds: [
-{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم" },
-{ name: "ألبيندازول", use: "الديدان", dose: "5–7.5 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "14 يوم" },
+{ name: "إيفرمكتين 1%", use: "الديدان والجرب والقراد", dose: "0.2 مجم / كجم", route: "حقن تحت الجلد", days: "جرعة واحدة، تتكرر بعد 14 يوم", withdraw: "35 يوم", s: "deworm" },
+{ name: "ألبيندازول", use: "الديدان", dose: "7.5 مجم / كجم", route: "فم", days: "جرعة واحدة", withdraw: "14 يوم", s: "deworm" },
 { name: "أوكسي تتراسيكلين", use: "التهاب رئوي / إسهال", dose: "10–20 مجم / كجم", route: "حقن عضل", days: "3 أيام", withdraw: "28 يوم" },
 { name: "فلونكسين ميجلومين", use: "خافض حرارة", dose: "2.2 مجم / كجم", route: "حقن", days: "3 أيام", withdraw: "4 أيام" },
 { name: "نحاس + أملاح معدنية", use: "نقص النحاس (شائع في الماعز)", dose: "حسب العلبة", route: "علف / أملاح", days: "مستمر", withdraw: "لا يوجد" },
@@ -793,6 +795,11 @@ tips: [
 study: { qty: 20, buy: 5000, days: 150, feedKg: 150, feedPrice: 15, saleWeight: 42, salePrice: 205, mortality: 4, meds: 70, other: 50, label: "الأسعار تقديرية" }
 }
 ]
+};
+const SRC = {
+pigeon: { t: "مراجعة أمراض الحمام — Vet Clin North Am (PMC7110632)", u: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7110632/" },
+deworm: { t: "جداول الديدان — كلية الطب البيطري، جامعة كالجاري", u: "https://vet.ucalgary.ca/research/sheep-parasite-control/dewormers" },
+fda: { t: "FDA — سحب ترخيص إنروفلوكساسين في الطيور (2005)", u: "https://www.fda.gov/animal-veterinary/recalls-withdrawals/withdrawal-enrofloxacin-poultry" }
 };
 </script>
 <script>
@@ -1014,7 +1021,7 @@ return '<div class="rw"><div class="age">' + esc(r.age) + '</div>' +
 '</div></div>';
 }).join("") + '</div>';
 } else if (S.tab === "meds") {
-body = '<div class="note">الجرعات أرقام مرجعية عامة. اللي على العلبة أو كلام الطبيب البيطري هو اللي يمشي، وخصوصًا <b>فترة السحب</b> قبل البيع.</div>' +
+body = '<div class="note">اللي مكتوب جنبه <b>«المصدر»</b> اتشاف في مرجع منشور واللينك موجود. الباقي أرقام مرجعية عامة مش متأكد منها. في الحالتين: العلبة أو كلام الطبيب البيطري هو اللي يمشي، وخصوصًا <b>فترة السحب</b> قبل البيع.</div>' +
 s.meds.map(function (m) {
 return '<div class="rowcard">' +
 '<div class="top"><b>' + esc(m.name) + '</b></div>' +
@@ -1023,6 +1030,8 @@ return '<div class="rowcard">' +
 '<div class="kv"><span class="k">طريقة</span><span class="v">' + esc(m.route) + '</span></div>' +
 '<div class="kv"><span class="k">المدة</span><span class="v">' + esc(m.days) + '</span></div>' +
 '<div class="kv"><span class="k">فترة السحب</span><span class="v" style="color:#a0453c">' + esc(m.withdraw) + '</span></div>' +
+(m.s ? '<div class="kv"><span class="k">المصدر</span><span class="v"><a class="src" target="_blank" rel="noopener" href="' + SRC[m.s].u + '">' + esc(SRC[m.s].t) + '</a></span></div>'
+: '<div class="kv"><span class="k">الحالة</span><span class="v" style="color:#9a8a5e">مرجعي — مش متأكد من الرقم</span></div>') +
 '</div>';
 }).join("");
 } else if (S.tab === "vacc") {
@@ -1289,4 +1298,4 @@ if (document.readyState !== "loading") boot();
 })();
 </script>
 </body>
-                </html>
+  </html>
