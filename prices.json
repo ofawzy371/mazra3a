@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "checked_at": "2026-12-15T13:03:28+02:00",
+  "groups": [
+    {
+      "id": "broilers", "title": "الفراخ في المزرعة", "unit": "ج.م / كجم",
+      "source": {"name": "دواجن · بورصة الدواجن الرئيسية", "url": "https://dwajn.net/poultry", "date": "2026-12-15", "updated_at": "2026-12-15T06:01:00+02:00"},
+      "items": [
+        {"id": "white-farm", "label": "البيضاء · تنفيذ", "min": 65},
+        {"id": "white-announced", "label": "البيضاء · المعلن", "min": 66},
+        {"id": "sasso-farm", "label": "الساسو · تنفيذ", "min": 85},
+        {"id": "sasso-announced", "label": "الساسو · المعلن", "min": 86},
+        {"id": "baladi-farm", "label": "البلدي · تنفيذ", "min": 100},
+        {"id": "baladi-announced", "label": "البلدي · المعلن", "min": 101}
+      ]
+    },
+    {
+      "id": "chicks", "title": "الكتاكيت", "unit": "ج.م / كتكوت",
+      "source": {"name": "دواجن · بورصة الدواجن الرئيسية", "url": "https://dwajn.net/", "date": "2026-12-15", "updated_at": "2026-12-15T02:01:00+02:00"},
+      "items": [
+        {"id": "white-company", "label": "أبيض شركات", "min": 17, "max": 22},
+        {"id": "white-ahali", "label": "أبيض أهالي", "min": 12, "max": 17}
+      ]
+    },
+    {
+      "id": "eggs", "title": "البيض جملة", "unit": "ج.م / كرتونة ٣٠ بيضة",
+      "source": {"name": "دواجن · بورصة الدواجن الرئيسية", "url": "https://dwajn.net/", "date": "2026-12-15", "updated_at": "2026-12-15T02:01:00+02:00"},
+      "items": [
+        {"id": "white-eggs", "label": "بيض أبيض", "min": 108, "max": 111},
+        {"id": "red-eggs", "label": "بيض أحمر", "min": 118, "max": 121}
+      ]
+    },
+    {
+      "id": "feed-alhamd", "title": "علف الحمد", "unit": "ج.م / طن",
+      "source": {"name": "المرشد للدواجن · صفحة الحمد", "url": "https://www.elmorshdledwagn.com/prices/company/293", "date": "2026-12-15"},
+      "items": [
+        {"id": "starter", "label": "بادي ٢٣٪", "min": 24600, "trend": "up"},
+        {"id": "grower", "label": "نامي ٢١٪", "min": 24550, "trend": "up"},
+        {"id": "finisher", "label": "ناهي ١٩٪", "min": 24450, "trend": "up"}
+      ]
+    },
+    {
+      "id": "feed-alqaed", "title": "علف القائد", "unit": "ج.م / طن",
+      "source": {"name": "أسعار كوم · أسعار علف التسمين", "url": "https://theprice1.com/broiler-feed-price/", "date": "2026-12-15"},
+      "items": [
+        {"id": "starter", "label": "بادي ٢٣٪", "min": 26000, "trend": "flat"},
+        {"id": "grower", "label": "نامي ٢١٪", "min": 25800, "trend": "flat"},
+        {"id": "finisher", "label": "ناهي ١٩٪", "min": 25300, "trend": "flat"}
+      ]
+    },
+    {
+      "id": "feed-dakahlia", "title": "علف الدقهلية", "unit": "ج.م / طن",
+      "source": {"name": "أسعار كوم · أسعار علف التسمين", "url": "https://theprice1.com/broiler-feed-price/", "date": "2026-12-15"},
+      "items": [
+        {"id": "starter", "label": "بادي ٢٣٪", "min": 25900, "trend": "flat"},
+        {"id": "grower", "label": "نامي ٢١٪", "min": 25500, "trend": "flat"},
+        {"id": "finisher", "label": "ناهي ١٩٪", "min": 25400, "trend": "flat"}
+      ]
+    }
+  ]
+}
