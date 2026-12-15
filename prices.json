@@ -1,303 +1,628 @@
 {
-  "version": 1,
-  "checked_at": "2026-12-15T13:25:17+02:00",
-  "groups": [
+ "version": 1,
+ "checked_at": "2026-12-15T15:58:00+02:00",
+ "groups": [
+  {
+   "id": "broilers",
+   "title": "الفراخ في المزرعة",
+   "unit": "ج.م / كجم",
+   "source": {
+    "name": "دواجن · بورصة الدواجن الرئيسية",
+    "url": "https://dwajn.net/poultry",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T06:01:00+02:00"
+   },
+   "items": [
     {
-      "id": "broilers",
-      "title": "الفراخ في المزرعة",
-      "unit": "ج.م / كجم",
-      "source": {
-        "name": "دواجن · بورصة الدواجن الرئيسية",
-        "url": "https://dwajn.net/poultry",
-        "date": "2026-12-15",
-        "updated_at": "2026-12-15T06:01:00+02:00"
-      },
-      "items": [
-        {
-          "id": "white-farm",
-          "label": "البيضاء · تنفيذ",
-          "min": 65
-        },
-        {
-          "id": "white-announced",
-          "label": "البيضاء · المعلن",
-          "min": 66
-        },
-        {
-          "id": "sasso-farm",
-          "label": "الساسو · تنفيذ",
-          "min": 85
-        },
-        {
-          "id": "sasso-announced",
-          "label": "الساسو · المعلن",
-          "min": 86
-        },
-        {
-          "id": "baladi-farm",
-          "label": "البلدي · تنفيذ",
-          "min": 100
-        },
-        {
-          "id": "baladi-announced",
-          "label": "البلدي · المعلن",
-          "min": 101
-        }
-      ]
+     "id": "white-farm",
+     "label": "البيضاء · تنفيذ",
+     "min": 65
     },
     {
-      "id": "chicks",
-      "title": "الكتاكيت",
-      "unit": "ج.م / كتكوت",
-      "source": {
-        "name": "دواجن · بورصة الدواجن الرئيسية",
-        "url": "https://dwajn.net/",
-        "date": "2026-12-15",
-        "updated_at": "2026-12-15T02:01:00+02:00"
-      },
-      "items": [
-        {
-          "id": "white-company",
-          "label": "أبيض شركات",
-          "min": 17,
-          "max": 22
-        },
-        {
-          "id": "white-ahali",
-          "label": "أبيض أهالي",
-          "min": 12,
-          "max": 17
-        }
-      ]
+     "id": "white-announced",
+     "label": "البيضاء · المعلن",
+     "min": 66
     },
     {
-      "id": "chick-companies",
-      "title": "الكتاكيت حسب الشركة",
-      "unit": "ج.م / كتكوت",
-      "source": {
-        "name": "المرشد للدواجن · جدول بورصة الكتاكيت",
-        "url": "https://www.elmorshdledwagn.com/?market=20261215",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "cairo",
-          "label": "القاهرة للدواجن",
-          "min": 15,
-          "date": "2026-12-14"
-        },
-        {
-          "id": "newhope",
-          "label": "نيوهوب إيجيبت للدواجن",
-          "min": 20,
-          "date": "2026-12-15"
-        },
-        {
-          "id": "wataniya",
-          "label": "الوطنية",
-          "min": 18,
-          "date": "2026-12-13"
-        },
-        {
-          "id": "wadi",
-          "label": "الوادي",
-          "min": 18,
-          "date": "2026-12-13"
-        },
-        {
-          "id": "anani",
-          "label": "العناني",
-          "min": 20,
-          "date": "2026-12-13"
-        },
-        {
-          "id": "makkah",
-          "label": "مكة المكرمة",
-          "min": 15,
-          "date": "2026-12-15"
-        },
-        {
-          "id": "newgene",
-          "label": "نيوجين",
-          "min": 15,
-          "date": "2026-12-12"
-        },
-        {
-          "id": "qasabi",
-          "label": "القصبي",
-          "min": 19,
-          "date": "2026-12-15"
-        }
-      ]
+     "id": "sasso-farm",
+     "label": "الساسو · تنفيذ",
+     "min": 85
     },
     {
-      "id": "eggs",
-      "title": "البيض جملة",
-      "unit": "ج.م / كرتونة ٣٠ بيضة",
-      "source": {
-        "name": "دواجن · بورصة الدواجن الرئيسية",
-        "url": "https://dwajn.net/",
-        "date": "2026-12-15",
-        "updated_at": "2026-12-15T02:01:00+02:00"
-      },
-      "items": [
-        {
-          "id": "white-eggs",
-          "label": "بيض أبيض",
-          "min": 108,
-          "max": 111
-        },
-        {
-          "id": "red-eggs",
-          "label": "بيض أحمر",
-          "min": 118,
-          "max": 121
-        }
-      ]
+     "id": "sasso-announced",
+     "label": "الساسو · المعلن",
+     "min": 86
     },
     {
-      "id": "feed-alhamd",
-      "title": "علف الحمد",
-      "unit": "ج.م / طن",
-      "source": {
-        "name": "المرشد للدواجن · صفحة الحمد",
-        "url": "https://www.elmorshdledwagn.com/prices/company/293",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "starter",
-          "label": "بادي ٢٣٪",
-          "min": 24600,
-          "trend": "up"
-        },
-        {
-          "id": "grower",
-          "label": "نامي ٢١٪",
-          "min": 24550,
-          "trend": "up"
-        },
-        {
-          "id": "finisher",
-          "label": "ناهي ١٩٪",
-          "min": 24450,
-          "trend": "up"
-        }
-      ]
+     "id": "baladi-farm",
+     "label": "البلدي · تنفيذ",
+     "min": 100
     },
     {
-      "id": "feed-alqaed",
-      "title": "علف القائد",
-      "unit": "ج.م / طن",
-      "source": {
-        "name": "أسعار كوم · أسعار علف التسمين",
-        "url": "https://theprice1.com/broiler-feed-price/",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "starter",
-          "label": "بادي ٢٣٪",
-          "min": 26000,
-          "trend": "flat"
-        },
-        {
-          "id": "grower",
-          "label": "نامي ٢١٪",
-          "min": 25800,
-          "trend": "flat"
-        },
-        {
-          "id": "finisher",
-          "label": "ناهي ١٩٪",
-          "min": 25300,
-          "trend": "flat"
-        }
-      ]
-    },
-    {
-      "id": "feed-dakahlia",
-      "title": "علف الدقهلية",
-      "unit": "ج.م / طن",
-      "source": {
-        "name": "أسعار كوم · أسعار علف التسمين",
-        "url": "https://theprice1.com/broiler-feed-price/",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "starter",
-          "label": "بادي ٢٣٪",
-          "min": 25900,
-          "trend": "flat"
-        },
-        {
-          "id": "grower",
-          "label": "نامي ٢١٪",
-          "min": 25500,
-          "trend": "flat"
-        },
-        {
-          "id": "finisher",
-          "label": "ناهي ١٩٪",
-          "min": 25400,
-          "trend": "flat"
-        }
-      ]
-    },
-    {
-      "id": "feed-newhope",
-      "title": "علف نيو هوب",
-      "unit": "ج.م / طن",
-      "source": {
-        "name": "عالم المال · أسعار أعلاف الدواجن",
-        "url": "https://alamalmal.net/article/945740/",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "starter",
-          "label": "بادي (النسبة مش منشورة)",
-          "min": 25950
-        },
-        {
-          "id": "grower",
-          "label": "نامي (النسبة مش منشورة)",
-          "min": 25500
-        },
-        {
-          "id": "finisher",
-          "label": "ناهي (النسبة مش منشورة)",
-          "min": 25500
-        }
-      ]
-    },
-    {
-      "id": "feed-wataniya",
-      "title": "علف الوطنية",
-      "unit": "ج.م / طن",
-      "source": {
-        "name": "عالم المال · جدول السوق اللي اتراجع",
-        "url": "https://alamalmal.net/article/945740/",
-        "date": "2026-12-15"
-      },
-      "items": [
-        {
-          "id": "starter",
-          "label": "بادي ٢٣٪",
-          "min": null
-        },
-        {
-          "id": "grower",
-          "label": "نامي ٢١٪",
-          "min": null
-        },
-        {
-          "id": "finisher",
-          "label": "ناهي ١٩٪",
-          "min": null
-        }
-      ]
+     "id": "baladi-announced",
+     "label": "البلدي · المعلن",
+     "min": 101
     }
-  ]
+   ]
+  },
+  {
+   "id": "chicks",
+   "title": "الكتاكيت",
+   "unit": "ج.م / كتكوت",
+   "source": {
+    "name": "دواجن · بورصة الدواجن الرئيسية",
+    "url": "https://dwajn.net/",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T02:01:00+02:00"
+   },
+   "items": [
+    {
+     "id": "white-company",
+     "label": "أبيض شركات",
+     "min": 17,
+     "max": 22
+    },
+    {
+     "id": "white-ahali",
+     "label": "أبيض أهالي",
+     "min": 12,
+     "max": 17
+    }
+   ]
+  },
+  {
+   "id": "chick-companies",
+   "title": "الكتاكيت حسب الشركة",
+   "unit": "ج.م / كتكوت",
+   "source": {
+    "name": "المرشد للدواجن · جدول بورصة الكتاكيت",
+    "url": "https://www.elmorshdledwagn.com/?market=20261215",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "cairo",
+     "label": "القاهرة للدواجن",
+     "min": 15,
+     "date": "2026-12-14"
+    },
+    {
+     "id": "newhope",
+     "label": "نيوهوب إيجيبت للدواجن",
+     "min": 20,
+     "date": "2026-12-15"
+    },
+    {
+     "id": "wataniya",
+     "label": "الوطنية",
+     "min": 18,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "wadi",
+     "label": "الوادي",
+     "min": 18,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "anani",
+     "label": "العناني",
+     "min": 20,
+     "date": "2026-12-13"
+    },
+    {
+     "id": "makkah",
+     "label": "مكة المكرمة",
+     "min": 15,
+     "date": "2026-12-15"
+    },
+    {
+     "id": "newgene",
+     "label": "نيوجين",
+     "min": 15,
+     "date": "2026-12-12"
+    },
+    {
+     "id": "qasabi",
+     "label": "القصبي",
+     "min": 19,
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "eggs",
+   "title": "البيض جملة",
+   "unit": "ج.م / كرتونة ٣٠ بيضة",
+   "source": {
+    "name": "دواجن · بورصة الدواجن الرئيسية",
+    "url": "https://dwajn.net/",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T02:01:00+02:00"
+   },
+   "items": [
+    {
+     "id": "white-eggs",
+     "label": "بيض أبيض",
+     "min": 108,
+     "max": 111
+    },
+    {
+     "id": "red-eggs",
+     "label": "بيض أحمر",
+     "min": 118,
+     "max": 121
+    }
+   ]
+  },
+  {
+   "id": "feed-alhamd",
+   "title": "علف الحمد",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "المرشد للدواجن · صفحة الحمد",
+    "url": "https://www.elmorshdledwagn.com/prices/company/293",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي ٢٣٪",
+     "min": 24600,
+     "trend": "up"
+    },
+    {
+     "id": "grower",
+     "label": "نامي ٢١٪",
+     "min": 24550,
+     "trend": "up"
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي ١٩٪",
+     "min": 24450,
+     "trend": "up"
+    }
+   ]
+  },
+  {
+   "id": "feed-alqaed",
+   "title": "علف القائد",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "أسعار كوم · أسعار علف التسمين",
+    "url": "https://theprice1.com/broiler-feed-price/",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي ٢٣٪",
+     "min": 26000,
+     "trend": "flat"
+    },
+    {
+     "id": "grower",
+     "label": "نامي ٢١٪",
+     "min": 25800,
+     "trend": "flat"
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي ١٩٪",
+     "min": 25300,
+     "trend": "flat"
+    }
+   ]
+  },
+  {
+   "id": "feed-dakahlia",
+   "title": "علف الدقهلية",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "أسعار كوم · أسعار علف التسمين",
+    "url": "https://theprice1.com/broiler-feed-price/",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي ٢٣٪",
+     "min": 25900,
+     "trend": "flat"
+    },
+    {
+     "id": "grower",
+     "label": "نامي ٢١٪",
+     "min": 25500,
+     "trend": "flat"
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي ١٩٪",
+     "min": 25400,
+     "trend": "flat"
+    }
+   ]
+  },
+  {
+   "id": "feed-newhope",
+   "title": "علف نيو هوب",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "عالم المال · أسعار أعلاف الدواجن",
+    "url": "https://alamalmal.net/article/945740/",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي (النسبة مش منشورة)",
+     "min": 25950
+    },
+    {
+     "id": "grower",
+     "label": "نامي (النسبة مش منشورة)",
+     "min": 25500
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي (النسبة مش منشورة)",
+     "min": 25500
+    }
+   ]
+  },
+  {
+   "id": "feed-wataniya",
+   "title": "علف الوطنية",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "عالم المال · جدول السوق اللي اتراجع",
+    "url": "https://alamalmal.net/article/945740/",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي ٢٣٪",
+     "min": null
+    },
+    {
+     "id": "grower",
+     "label": "نامي ٢١٪",
+     "min": null
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي ١٩٪",
+     "min": null
+    }
+   ]
+  },
+  {
+   "id": "young",
+   "title": "صغار الأنواع · سعر الوحدة",
+   "unit": "ج.م / كتكوت",
+   "source": {
+    "name": "دواجن · بورصة الدواجن الرئيسية",
+    "url": "https://dwajn.net/chicks/chicks-29",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "duck-day",
+     "label": "بط مسكوفي عمر يوم",
+     "min": 40,
+     "max": 41,
+     "date": "2026-12-15",
+     "src": {
+      "name": "بورصة الدواجن · كتاكيت",
+      "url": "https://poultryexchange.live/"
+     },
+     "unit": "ج.م / كتكوت"
+    },
+    {
+     "id": "quail-day",
+     "label": "سمان أبيض · كتكوت",
+     "min": 10,
+     "max": 11,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/chicks/chicks-29"
+     },
+     "unit": "ج.م / كتكوت"
+    },
+    {
+     "id": "turkey-poult",
+     "label": "رومي أبيض ١٫٢٥ كجم",
+     "min": 300,
+     "date": "2026-12-14",
+     "src": {
+      "name": "دواجن · كتاكيت",
+      "url": "https://dwajn.net/chicks/chicks-28"
+     },
+     "unit": "ج.م / كتكوت"
+    }
+   ]
+  },
+  {
+   "id": "feeds",
+   "title": "الأعلاف · سعر الطن (تسمين وحلوب مش منفصلين في المصادر)",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "جريدة المال · أسعار الأعلاف",
+    "url": "https://almalnews.com/2153966/",
+    "date": "2026-12-15"
+   },
+   "items": [
+    {
+     "id": "starter",
+     "label": "بادي ٢٣٪",
+     "min": 22500,
+     "max": 26000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "grower",
+     "label": "نامي ٢١٪",
+     "min": 22650,
+     "max": 25600,
+     "date": "2026-12-09",
+     "src": {
+      "name": "تفصيلة · أسعار الأعلاف",
+      "url": "https://www.tafsela.net/120666"
+     }
+    },
+    {
+     "id": "finisher",
+     "label": "ناهي ١٩٪",
+     "min": 22500,
+     "max": 25400,
+     "date": "2026-12-09",
+     "src": {
+      "name": "تفصيلة · أسعار الأعلاف",
+      "url": "https://www.tafsela.net/120666"
+     }
+    },
+    {
+     "id": "layer",
+     "label": "بياض",
+     "min": 21300,
+     "max": 22800,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "duck",
+     "label": "بط",
+     "min": 22000,
+     "max": 23000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "quail",
+     "label": "سمان",
+     "min": 21000,
+     "max": 22000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "turkey",
+     "label": "رومي",
+     "min": 23000,
+     "max": 25000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "cattle",
+     "label": "مواشي",
+     "min": 16500,
+     "max": 18800,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "cattle-fatten",
+     "label": "مواشي تسمين",
+     "min": null,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "cattle-dairy",
+     "label": "مواشي حلوب",
+     "min": null,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "rabbit",
+     "label": "أرانب (نحو)",
+     "min": 16000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "pigeon",
+     "label": "حمام",
+     "min": 17100,
+     "max": 20000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    },
+    {
+     "id": "sheep",
+     "label": "أغنام (نحو)",
+     "min": 16000,
+     "date": "2026-12-15",
+     "src": {
+      "name": "جريدة المال · أسعار الأعلاف",
+      "url": "https://almalnews.com/2153966/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "livestock",
+   "title": "الحيوانات الحية",
+   "unit": "ج.م / كجم",
+   "source": {
+    "name": "دواجن · بورصة الدواجن الرئيسية",
+    "url": "https://dwajn.net/poultry",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T06:01:00+02:00"
+   },
+   "items": [
+    {
+     "id": "duck-muscovy",
+     "label": "بط مسكوفي",
+     "min": 95,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "duck-muller",
+     "label": "بط مولر",
+     "min": 70,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "duck-french",
+     "label": "بط فرنساوي",
+     "min": 60,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "quail-live",
+     "label": "سمان",
+     "min": 80,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "turkey-white",
+     "label": "رومي أبيض",
+     "min": 140,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "turkey-black",
+     "label": "رومي أسود",
+     "min": 150,
+     "date": "2026-12-15",
+     "src": {
+      "name": "دواجن · بورصة الدواجن الرئيسية",
+      "url": "https://dwajn.net/poultry"
+     },
+     "unit": "ج.م / كجم"
+    },
+    {
+     "id": "calf",
+     "label": "عجول / بتلو قائم",
+     "min": 182,
+     "max": 188,
+     "date": "2026-12-15",
+     "src": {
+      "name": "بورصة لحوم مصر · بورصة المواشي",
+      "url": "https://www.meatmasr.com/cattle/"
+     },
+     "unit": "ج.م / كجم قائم"
+    },
+    {
+     "id": "buffalo",
+     "label": "جاموس قائم",
+     "min": 165,
+     "max": 175,
+     "date": "2026-12-15",
+     "src": {
+      "name": "بورصة لحوم مصر · بورصة المواشي",
+      "url": "https://www.meatmasr.com/cattle/"
+     },
+     "unit": "ج.م / كجم قائم"
+    },
+    {
+     "id": "lamb",
+     "label": "ضاني / خراف قائم",
+     "min": 277,
+     "max": 283,
+     "date": "2026-12-15",
+     "src": {
+      "name": "بورصة لحوم مصر · بورصة المواشي",
+      "url": "https://www.meatmasr.com/cattle/"
+     },
+     "unit": "ج.م / كجم قائم"
+    },
+    {
+     "id": "goat",
+     "label": "جدي / ماعز قائم",
+     "min": 235,
+     "max": 240,
+     "date": "2026-12-15",
+     "src": {
+      "name": "بورصة لحوم مصر · بورصة المواشي",
+      "url": "https://www.meatmasr.com/cattle/"
+     },
+     "unit": "ج.م / كجم قائم"
+    }
+   ]
+  }
+ ]
 }
