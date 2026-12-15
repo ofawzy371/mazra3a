@@ -428,7 +428,7 @@ tips: [
 "عزل أي طير جديد 3 أسابيع قبل ما يدخل المسكن — ده بيوفر عليك أدوية شهر.",
 "الحصى (جرش) مش رفاهية: من غيره الهضم ضعيف والقشرة بتطلع رقيقة."
 ],
-study: { qty: 50, buy: 350, days: 40, feedKg: 5.2, feedPrice: 16, saleWeight: 0.6, salePrice: 220, mortality: 8, meds: 20, other: 10, label: "الوحدة زوج · الأسعار تقديرية" }
+study: { qty: 50, buy: 0, days: 40, feedKg: 3.0, feedPrice: 16, saleWeight: 1.2, salePrice: 220, mortality: 10, meds: 20, other: 10, label: "الوحدة زوج · سعر الشراء صفر لو الحمام عندك · الأسعار تقديرية" }
 },
 {
 id: "turkey",
@@ -530,7 +530,7 @@ tips: [
 "البط حساس لسموم العفن (الأفلاتوكسين) — خزّن العلف جاف.",
 "بطة واحدة مريضة بتظهر بسرعة: ريش مبلول وعين دامعة = افحص."
 ],
-study: { qty: 100, buy: 35, days: 60, feedKg: 9, feedPrice: 18, saleWeight: 3.0, salePrice: 75, mortality: 6, meds: 8, other: 5, label: "الأسعار تقديرية" }
+study: { qty: 100, buy: 35, days: 60, feedKg: 9, feedPrice: 18, saleWeight: 3.0, salePrice: 85, mortality: 6, meds: 8, other: 5, label: "الأسعار تقديرية" }
 },
 {
 id: "quail",
@@ -575,7 +575,7 @@ tips: [
 "بيض السمان ما يتخزنش طويل: 7–10 أيام في مكان بارد.",
 "السمان بيطير — غطي المسكن أو اقص الجناح."
 ],
-study: { qty: 500, buy: 12, days: 42, feedKg: 0.85, feedPrice: 24, saleWeight: 0.2, salePrice: 130, mortality: 7, meds: 2, other: 2, label: "الأسعار تقديرية" }
+study: { qty: 500, buy: 8, days: 42, feedKg: 0.85, feedPrice: 24, saleWeight: 0.22, salePrice: 170, mortality: 7, meds: 2, other: 2, label: "الأسعار تقديرية" }
 },
 {
 id: "rabbit",
@@ -790,7 +790,7 @@ tips: [
 "الحوافر لازم تتقص كل 6–8 أسابيع وإلا بتعرج وتوقف أكل.",
 "الشامي بيدي لبن أكتر بس بياكل أكتر — احسبها في الدراسة."
 ],
-study: { qty: 20, buy: 5000, days: 150, feedKg: 150, feedPrice: 15, saleWeight: 42, salePrice: 190, mortality: 4, meds: 70, other: 50, label: "الأسعار تقديرية" }
+study: { qty: 20, buy: 5000, days: 150, feedKg: 150, feedPrice: 15, saleWeight: 42, salePrice: 205, mortality: 4, meds: 70, other: 50, label: "الأسعار تقديرية" }
 }
 ]
 };
@@ -960,7 +960,7 @@ var html =
 '<div class="tag">' + esc(DATA.app.sub) + '</div>' +
 '<div class="statrow">' +
 '<div class="stat"><b class="num">' + DATA.species.length + '</b><span>أنواع</span></div>' +
-'<div class="stat"><b class="num">' + totalTypes + '</b><span>سلالة/نوع</span></div>' +
+'<div class="stat"><b class="num">' + totalTypes + '</b><span>نوع وسلالة</span></div>' +
 '<div class="stat"><b class="num">' + saved.length + '</b><span>دراسة محفوظة</span></div>' +
 '</div>' +
 '</div>' +
@@ -1289,4 +1289,4 @@ if (document.readyState !== "loading") boot();
 })();
 </script>
 </body>
-</html>
+        </html>
