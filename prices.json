@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked_at": "2026-12-15T15:58:00+02:00",
+ "checked_at": "2026-12-16T09:00:00+02:00",
  "groups": [
   {
    "id": "broilers",
@@ -9,8 +9,8 @@
    "source": {
     "name": "دواجن · بورصة الدواجن الرئيسية",
     "url": "https://dwajn.net/poultry",
-    "date": "2026-12-15",
-    "updated_at": "2026-12-15T06:01:00+02:00"
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T02:01:00+02:00"
    },
    "items": [
     {
@@ -52,8 +52,8 @@
    "source": {
     "name": "دواجن · بورصة الدواجن الرئيسية",
     "url": "https://dwajn.net/",
-    "date": "2026-12-15",
-    "updated_at": "2026-12-15T02:01:00+02:00"
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T02:01:00+02:00"
    },
    "items": [
     {
@@ -137,8 +137,8 @@
    "source": {
     "name": "دواجن · بورصة الدواجن الرئيسية",
     "url": "https://dwajn.net/",
-    "date": "2026-12-15",
-    "updated_at": "2026-12-15T02:01:00+02:00"
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T02:01:00+02:00"
    },
    "items": [
     {
@@ -162,7 +162,7 @@
    "source": {
     "name": "المرشد للدواجن · صفحة الحمد",
     "url": "https://www.elmorshdledwagn.com/prices/company/293",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "items": [
     {
@@ -192,7 +192,7 @@
    "source": {
     "name": "أسعار كوم · أسعار علف التسمين",
     "url": "https://theprice1.com/broiler-feed-price/",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "items": [
     {
@@ -222,7 +222,7 @@
    "source": {
     "name": "أسعار كوم · أسعار علف التسمين",
     "url": "https://theprice1.com/broiler-feed-price/",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
    },
    "items": [
     {
@@ -351,53 +351,53 @@
    "title": "الأعلاف · سعر الطن (تسمين وحلوب مش منفصلين في المصادر)",
    "unit": "ج.م / طن",
    "source": {
-    "name": "جريدة المال · أسعار الأعلاف",
-    "url": "https://almalnews.com/2153966/",
-    "date": "2026-12-15"
+    "name": "تفصيلة · أسعار الأعلاف",
+    "url": "https://www.tafsela.net/124948",
+    "date": "2026-12-16"
    },
    "items": [
     {
      "id": "starter",
      "label": "بادي ٢٣٪",
-     "min": 22500,
+     "min": 23050,
      "max": 26000,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
-      "name": "جريدة المال · أسعار الأعلاف",
-      "url": "https://almalnews.com/2153966/"
+      "name": "تفصيلة · أسعار الأعلاف",
+      "url": "https://www.tafsela.net/124948"
      }
     },
     {
      "id": "grower",
      "label": "نامي ٢١٪",
-     "min": 22650,
-     "max": 25600,
-     "date": "2026-12-09",
+     "min": 22950,
+     "max": 25950,
+     "date": "2026-12-16",
      "src": {
       "name": "تفصيلة · أسعار الأعلاف",
-      "url": "https://www.tafsela.net/120666"
+      "url": "https://www.tafsela.net/124948"
      }
     },
     {
      "id": "finisher",
      "label": "ناهي ١٩٪",
-     "min": 22500,
-     "max": 25400,
-     "date": "2026-12-09",
+     "min": 22800,
+     "max": 25850,
+     "date": "2026-12-16",
      "src": {
       "name": "تفصيلة · أسعار الأعلاف",
-      "url": "https://www.tafsela.net/120666"
+      "url": "https://www.tafsela.net/124948"
      }
     },
     {
      "id": "layer",
      "label": "بياض",
-     "min": 21300,
-     "max": 22800,
-     "date": "2026-12-15",
+     "min": 17750,
+     "max": 22200,
+     "date": "2026-12-16",
      "src": {
-      "name": "جريدة المال · أسعار الأعلاف",
-      "url": "https://almalnews.com/2153966/"
+      "name": "تفصيلة · أسعار الأعلاف",
+      "url": "https://www.tafsela.net/124948"
      }
     },
     {
@@ -405,10 +405,10 @@
      "label": "بط",
      "min": 22000,
      "max": 23000,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
-      "name": "جريدة المال · أسعار الأعلاف",
-      "url": "https://almalnews.com/2153966/"
+      "name": "تفصيلة · أسعار الأعلاف",
+      "url": "https://www.tafsela.net/124948"
      }
     },
     {
@@ -504,15 +504,15 @@
    "source": {
     "name": "دواجن · بورصة الدواجن الرئيسية",
     "url": "https://dwajn.net/poultry",
-    "date": "2026-12-15",
-    "updated_at": "2026-12-15T06:01:00+02:00"
+    "date": "2026-12-16",
+    "updated_at": "2026-12-16T12:00:00+02:00"
    },
    "items": [
     {
      "id": "duck-muscovy",
      "label": "بط مسكوفي",
      "min": 95,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -523,7 +523,7 @@
      "id": "duck-muller",
      "label": "بط مولر",
      "min": 70,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -534,7 +534,7 @@
      "id": "duck-french",
      "label": "بط فرنساوي",
      "min": 60,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -545,7 +545,7 @@
      "id": "quail-live",
      "label": "سمان",
      "min": 80,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -556,7 +556,7 @@
      "id": "turkey-white",
      "label": "رومي أبيض",
      "min": 140,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -567,7 +567,7 @@
      "id": "turkey-black",
      "label": "رومي أسود",
      "min": 150,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "دواجن · بورصة الدواجن الرئيسية",
       "url": "https://dwajn.net/poultry"
@@ -579,7 +579,7 @@
      "label": "عجول / بتلو قائم",
      "min": 182,
      "max": 188,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "بورصة لحوم مصر · بورصة المواشي",
       "url": "https://www.meatmasr.com/cattle/"
@@ -591,7 +591,7 @@
      "label": "جاموس قائم",
      "min": 165,
      "max": 175,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "بورصة لحوم مصر · بورصة المواشي",
       "url": "https://www.meatmasr.com/cattle/"
@@ -603,7 +603,7 @@
      "label": "ضاني / خراف قائم",
      "min": 277,
      "max": 283,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "بورصة لحوم مصر · بورصة المواشي",
       "url": "https://www.meatmasr.com/cattle/"
@@ -615,7 +615,7 @@
      "label": "جدي / ماعز قائم",
      "min": 235,
      "max": 240,
-     "date": "2026-12-15",
+     "date": "2026-12-16",
      "src": {
       "name": "بورصة لحوم مصر · بورصة المواشي",
       "url": "https://www.meatmasr.com/cattle/"
