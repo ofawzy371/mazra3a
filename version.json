@@ -1,12 +1,12 @@
 {
- "version": "2026.12.15-2103",
- "built_at": "2026-12-15T21:03:00+02:00",
- "label": "١٥ ديسمبر ٢٠٢٦، ٩:٠٣ م (القاهرة)",
+ "version": "2026.12.16-2218",
+ "built_at": "2026-12-16T22:18:32+02:00",
+ "label": "١٦ ديسمبر ٢٠٢٦، ١٠:١٨ م (القاهرة)",
  "file": "AE-Farm-Offline.html",
  "version_url": "https://ofawzy371.github.io/mazra3a/version.json",
  "download": "https://github.com/ofawzy371/mazra3a/releases/latest/download/AE-Farm-Offline.html",
- "download_tag": "https://github.com/ofawzy371/mazra3a/releases/download/offline-copy-2026-12-15-v4/AE-Farm-Offline.html",
- "tag": "offline-copy-2026-12-15-v4",
- "size": 491453,
- "sha256": "98d15caa6ad650707e06a019230c65957866bdc182c600acdfcf4d33f20001b0"
+ "download_tag": "https://github.com/ofawzy371/mazra3a/releases/download/offline-copy-2026-12-16-v5/AE-Farm-Offline.html",
+ "tag": "offline-copy-2026-12-16-v5",
+ "size": 496859,
+ "sha256": "b73b20d596422c4f716e1f115a226fc29930b1f3cd99035e13e04988946a18e5"
 }
