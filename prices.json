@@ -788,6 +788,24 @@
        "max": 26400,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 23050,
+       "max": 26400
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 22500,
+       "max": 26000
+      }
      ]
     },
     {
@@ -818,6 +836,16 @@
        "max": 26000,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 22950,
+       "max": 26000
+      }
      ]
     },
     {
@@ -847,6 +875,16 @@
        "min": 22800,
        "max": 25900,
        "pub": "tafsela"
+      }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 22800,
+       "max": 25900
       }
      ]
     },
@@ -885,6 +923,24 @@
        "max": 22700,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 17750,
+       "max": 22700
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 21300,
+       "max": 22800
+      }
      ]
     },
     {
@@ -913,6 +969,24 @@
        "min": 22000,
        "max": 23000,
        "pub": "tafsela"
+      }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 22000,
+       "max": 23000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 22000,
+       "max": 23000
       }
      ]
     },
@@ -943,6 +1017,24 @@
        "max": 22000,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 21000,
+       "max": 22000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 21000,
+       "max": 22000
+      }
      ]
     },
     {
@@ -972,6 +1064,24 @@
        "max": 25000,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 23000,
+       "max": 25000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 23000,
+       "max": 25000
+      }
      ]
     },
     {
@@ -1000,6 +1110,24 @@
        "min": 16500,
        "max": 18800,
        "pub": "tafsela"
+      }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 16500,
+       "max": 18800
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 16500,
+       "max": 18800
       }
      ]
     },
@@ -1048,6 +1176,22 @@
        "min": 16000,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 16000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 16000
+      }
      ]
     },
     {
@@ -1077,6 +1221,24 @@
        "max": 20000,
        "pub": "tafsela"
       }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 17100,
+       "max": 20000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 17100,
+       "max": 20000
+      }
      ]
     },
     {
@@ -1101,6 +1263,22 @@
        "d": "2026-12-17",
        "min": 16000,
        "pub": "tafsela"
+      }
+     ],
+     "quotes": [
+      {
+       "pub": "tafsela",
+       "n": "تفصيلة",
+       "u": "https://www.tafsela.net/125463",
+       "d": "2026-12-17",
+       "min": 16000
+      },
+      {
+       "pub": "almalnews",
+       "n": "المال",
+       "u": "https://almalnews.com/2154541/",
+       "d": "2026-12-17",
+       "min": 16000
       }
      ]
     }
