@@ -1410,6 +1410,212 @@
    ]
   },
   {
+   "id": "fish-market",
+   "title": "السمك والجمبري · سعر الكيلو",
+   "unit": "ج.م / كجم",
+   "source": {
+    "name": "بورصة لحوم مصر · السمك",
+    "url": "https://www.meatmasr.com/fish/",
+    "pub": "meatmasr",
+    "date": "2026-12-18"
+   },
+   "items": [
+    {
+     "id": "tilapia",
+     "label": "بلطي",
+     "min": 67,
+     "max": 74,
+     "date": "2026-12-18",
+     "quotes": [
+      {
+       "url": "https://www.meatmasr.com/fish/",
+       "pub": "meatmasr",
+       "min": 67,
+       "max": 74,
+       "d": "2026-12-18",
+       "n": "بورصة لحوم مصر"
+      },
+      {
+       "url": "https://masryhor.com/article/news-20261218-1b05dc06-179757363393",
+       "pub": "obour",
+       "min": 67,
+       "max": 74,
+       "d": "2026-12-18",
+       "n": "سوق العبور"
+      }
+     ]
+    },
+    {
+     "id": "mullet",
+     "label": "بوري",
+     "min": 110,
+     "max": 210,
+     "date": "2026-12-18",
+     "quotes": [
+      {
+       "url": "https://www.meatmasr.com/fish/",
+       "pub": "meatmasr",
+       "min": 110,
+       "max": 210,
+       "d": "2026-12-18",
+       "n": "بورصة لحوم مصر"
+      },
+      {
+       "url": "https://masryhor.com/article/news-20261218-1b05dc06-179757363393",
+       "pub": "obour",
+       "min": 110,
+       "max": 210,
+       "d": "2026-12-18",
+       "n": "سوق العبور"
+      }
+     ]
+    },
+    {
+     "id": "carp",
+     "label": "مبروك",
+     "min": null,
+     "date": "2026-12-18"
+    },
+    {
+     "id": "catfish",
+     "label": "قراميط",
+     "min": null,
+     "date": "2026-12-18"
+    },
+    {
+     "id": "shrimp-jumbo",
+     "label": "جمبري جامبو",
+     "min": 1000,
+     "max": 1150,
+     "date": "2026-12-18",
+     "quotes": [
+      {
+       "url": "https://www.meatmasr.com/fish/",
+       "pub": "meatmasr",
+       "min": 1000,
+       "max": 1150,
+       "d": "2026-12-18",
+       "n": "بورصة لحوم مصر"
+      },
+      {
+       "url": "https://masryhor.com/article/news-20261218-1b05dc06-179757363393",
+       "pub": "obour",
+       "min": 1000,
+       "max": 1150,
+       "d": "2026-12-18",
+       "n": "سوق العبور"
+      }
+     ]
+    },
+    {
+     "id": "shrimp-lg",
+     "label": "جمبري كبير (مقاس ١)",
+     "min": 875,
+     "max": 975,
+     "date": "2026-12-18",
+     "quotes": [
+      {
+       "url": "https://www.meatmasr.com/fish/",
+       "pub": "meatmasr",
+       "min": 875,
+       "max": 975,
+       "d": "2026-12-18",
+       "n": "بورصة لحوم مصر"
+      },
+      {
+       "url": "https://masryhor.com/article/news-20261218-1b05dc06-179757363393",
+       "pub": "obour",
+       "min": 875,
+       "max": 975,
+       "d": "2026-12-18",
+       "n": "سوق العبور"
+      }
+     ]
+    },
+    {
+     "id": "shrimp-md",
+     "label": "جمبري وسط",
+     "min": 750,
+     "max": 850,
+     "date": "2026-12-18"
+    },
+    {
+     "id": "shrimp-sm",
+     "label": "جمبري صغير بلدي",
+     "min": 200,
+     "max": 400,
+     "date": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "fish-feeds",
+   "title": "أعلاف الأسماك · سعر الطن حسب البروتين",
+   "unit": "ج.م / طن",
+   "source": {
+    "name": "صوت · أسعار أعلاف الأسماك",
+    "url": "https://sawt.news/news/13920",
+    "pub": "sawt",
+    "date": "2026-07-22"
+   },
+   "items": [
+    {
+     "id": "p21",
+     "label": "علف ٢١٪ بروتين",
+     "min": 21500,
+     "date": "2026-07-22"
+    },
+    {
+     "id": "p25",
+     "label": "علف ٢٥٪ بروتين",
+     "min": 25500,
+     "date": "2026-07-22"
+    },
+    {
+     "id": "p27",
+     "label": "علف ٢٧٪ بروتين",
+     "min": 26500,
+     "date": "2026-07-22"
+    },
+    {
+     "id": "p30",
+     "label": "علف ٣٠٪ بروتين",
+     "min": 27500,
+     "date": "2026-07-22",
+     "src": {
+      "name": "صوت · أسعار أعلاف الأسماك",
+      "url": "https://sawt.news/news/13920",
+      "pub": "sawt",
+      "date": "2026-07-22"
+     }
+    },
+    {
+     "id": "p30-dakahlia",
+     "label": "علف ٣٠٪ · الدقهلية للدواجن",
+     "min": 27000,
+     "date": "2026-07-22",
+     "src": {
+      "name": "صوت · أسعار أعلاف الأسماك",
+      "url": "https://sawt.news/news/13920",
+      "pub": "sawt",
+      "date": "2026-07-22"
+     }
+    },
+    {
+     "id": "p30-cairo",
+     "label": "علف ٣٠٪ · القاهرة للأعلاف وأللر أكوا إيجيبت",
+     "min": 27500,
+     "date": "2026-07-22",
+     "src": {
+      "name": "صوت · أسعار أعلاف الأسماك",
+      "url": "https://sawt.news/news/13920",
+      "pub": "sawt",
+      "date": "2026-07-22"
+     }
+    }
+   ]
+  },
+  {
    "id": "livestock",
    "title": "الحيوانات الحية",
    "unit": "ج.م / كجم",
