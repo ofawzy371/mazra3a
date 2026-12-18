@@ -1,4 +1,4 @@
-const CACHE = 'ae-mazra3a-cache-v3';
+const CACHE = 'ae-mazra3a-cache-v4';
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const MANIFEST = new URL('./manifest.webmanifest', self.registration.scope).href;
 self.addEventListener('install', e => {

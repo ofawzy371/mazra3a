@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 7,
  "updated": "2026-12-18",
  "species": {
   "chicken": {
@@ -77,7 +77,1417 @@
      ]
     }
    ],
-   "gaps": "الخريف والشتاء والربيع والبرسيم والشعير المستنبت والحشرات: مصادرها لسه ما اتجمعتش، فخاناتها فاضية."
+   "gaps": "الخريف والشتاء والربيع والبرسيم والشعير المستنبت والحشرات: مصادرها لسه ما اتجمعتش، فخاناتها فاضية.",
+   "clean": {
+    "steps": [
+     {
+      "t": "إخراج الفرشة والتنظيف الجاف: شيل الفرشة والأتربة والبقايا من العنبر كله",
+      "src": "Hybrid Turkeys · Barn Cleaning and Disinfection",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     },
+     {
+      "t": "غسل العنبر ومنطقة الدخول بمحلول غسيل مبدئي (pre-wash)",
+      "src": "Hybrid Turkeys",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     },
+     {
+      "t": "سيب المبنى يجف ٢٤ ساعة — المصدر بيسميها أهم خطوة في التعقيم",
+      "src": "Hybrid Turkeys",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     },
+     {
+      "t": "رش المبنى كله بمطهر بيطري واسع المدى (virucidal)",
+      "src": "Hybrid Turkeys",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     },
+     {
+      "t": "رش الأرض والحيطان بمطهر باقي (residual)",
+      "src": "Hybrid Turkeys",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     },
+     {
+      "t": "بعد فرش الفرشة: تعفير حراري (thermal fogging) للعنبر",
+      "src": "Hybrid Turkeys",
+      "url": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/"
+     }
+    ],
+    "rest": "٢١ يوم راحة بين الدورات، منها ٧ أيام العنبر فاضي بعد التنظيف وقبل تجهيز الدورة الجديدة (Hybrid Turkeys). وفي مزارع الأمهات: ٢٨ يوم من آخر تعقيم لأول تحضين (Cobb).",
+    "restUrl": "https://www.hybridturkeys.com/en/resources/commercial-management/biosecurity/managing-internal-risks/",
+    "extra": "نظام «الكل خرج والكل دخل»: دفعة واحدة في العمر الواحد، وبعدها تنظيف كامل — أقل خطر لنقل المرض.",
+    "extraUrl": "https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard"
+   },
+   "symptoms": {
+    "note": "مساعدة على التفكير، مش تشخيص. الأمراض كتير منها نفس الأعراض، والتشخيص النهائي للمختبر والطبيب. الأسباب اللي تحت كلها من مرجع بيطري واحد مسمّى، وأي عرض مش مغطى بيظهر كده.",
+    "items": [
+     {
+      "id": "resp",
+      "t": "أعراض تنفسية: عطس، كحة، صوت متحشرج، إفرازات من الأنف أو العين، صعوبة تنفس",
+      "causes": [
+       {
+        "n": "النيوكاسل (ND)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "التهاب الشعب الهوائية المعدي (IB)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الميكوبلازما · المرض التنفسي المزمن (CRD)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الكوليباسيلوز (E. coli) — غالبًا ثانوي لعدوى تنفسية",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "أنفلونزا الطيور (خاصة عالية الضراوة: نفوق عالي مع أعراض تنفسية)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الرشاشيات (Aspergillosis) في الكتاكيت تحت ٣ أسابيع",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "neuro",
+      "t": "أعراض عصبية: ترنح، شلل، رقبة ملتوية، ارتعاش",
+      "causes": [
+       {
+        "n": "النيوكاسل (ND)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "مرض ماريك (شلل الأرجل)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "التهاب المخ والنخاع الطيري (Avian encephalomyelitis) في كتاكيت ١–٣ أسابيع",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "diarr",
+      "t": "إسهال (خصوصًا أخضر أو دموي) أو زرق غير طبيعي",
+      "causes": [
+       {
+        "n": "السالمونيلا (Pullorum / Gallinarum) — إسهال ونفوق عالي في الكتاكيت",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الكوليباسيلوز (E. coli)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "النيوكاسل (إسهال أخضر مع أعراض تنفسية أو عصبية)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "skin",
+      "t": "قشور أو حبيبات على العرف والوش والمنقار، أو قرح في الفم",
+      "causes": [
+       {
+        "n": "جدري الطيور (Fowlpox) — الشكل الجاف قرح جلدية، والشكل الرطب قرح في الفم والقصبة قد تسد التنفس",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الفافوس (Favus) — طبقة بيضاء طباشيرية على العرف",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "eggs",
+      "t": "هبوط إنتاج البيض أو قشرة بيض غير طبيعية",
+      "causes": [
+       {
+        "n": "التهاب الشعب الهوائية المعدي (IB) — تشوهات القشرة",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "النيوكاسل (ND) — هبوط الإنتاج مع أعراض تنفسية",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "waste",
+      "t": "هزال وفقدان وزن بدون سبب واضح",
+      "causes": [
+       {
+        "n": "مرض ماريك — أورام داخلية والهزال ممكن يكون العرض الوحيد",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "sudden",
+      "t": "نفوق مفاجئ أو ارتفاع سريع في النفوق",
+      "causes": [
+       {
+        "n": "أنفلونزا الطيور عالية الضراوة (HPAI)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "النيوكاسل الحاد",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "السالمونيلا في الكتاكيت",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "الرشاشيات في الكتاكيت (نفوق عالي في المصابين)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     },
+     {
+      "id": "paras",
+      "t": "حكة، فقدان ريش، حشرات أو قشور صغيرة على الريش أو حول المخرج",
+      "causes": [
+       {
+        "n": "القمل والقراد الأحمر (Dermanyssus gallinae) — القراد بيمتص دم ليلًا ويسبب أنيميا",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       },
+       {
+        "n": "قراد الطيور (fowl ticks)",
+        "s": "ميرك · دليل الطب البيطري (أمراض الدجاج البلدية)",
+        "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/common-infectious-diseases-in-backyard-poultry"
+       }
+      ]
+     }
+    ],
+    "first": "اعزل المصاب في مكان لوحده، ومية شرب نظيفة باستمرار، وتهوية من غير تيار هوا، وسجّل عدد المصاب والنافق كل يوم، وما تخلطش دوا من غير تشخيص.",
+    "vetRule": "كلّم الطبيب فورًا لو: نفوق مفاجئ أو النفوق بيزيد يوم ورا يوم، أو أعراض عصبية (شلل/التواء رقبة)، أو إسهال دموي، أو صعوبة تنفس مع انتفاخ الوش، أو أعراض ظهرت بعد إدخال طيور جديدة. ولو العرض مستمر أكتر من يومين من غير تحسن.",
+    "disclaimer": "اللي فوق مش تشخيص ولا وصفة. مفيش جرعات هنا؛ الجرعة قرار الطبيب على حسب النوع والوزن والمرحلة."
+   }
+  },
+  "tilapia": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "FAO · El-Sayed 2013 · Tilapia culture",
+     "url": "https://www.fao.org/fishery/docs/CDrom/T583/root/04.pdf",
+     "do": [
+      "الحرارة المثلى للنوع ده: ٢٧–٣٠°م (المصدر في تاب المياه)",
+      "الأكسجين: أقل من ٥ مجم/لتر خطر — راقب الفجر، وفي ٣–٥ قلّل العلف",
+      "قلّل العلف في أيام الحر الشديد وسجّل النافق",
+      "فوق ٢٨–٣٠°م خطر المكورات العقدية بيزيد مع التكدس وقلة أكسجين الفجر — راقب السباحة الدائرية والعين البارزة"
+     ],
+     "cycle": "تخزين مايو–يونيو · حصاد بعد ٥–٧ شهور"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "FAO · El-Sayed 2013 · Tilapia culture",
+     "url": "https://www.fao.org/fishery/docs/CDrom/T583/root/04.pdf",
+     "do": [
+      "الحرارة بتنزل تحت النطاق الأمثل فالنمو بيقل — عدّل العلف على قدر الأكل",
+      "الأسماك اللي بتعيش للشتا بتكبر أكتر في الدورة الجاية (تخزين شتوي)",
+      "البلطي بيتحمل الشتا لو المية ما نزلتش عن حدوده؛ راجع جدول المياه"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "FAO · El-Sayed 2013 · Tilapia culture",
+     "url": "https://www.fao.org/fishery/docs/CDrom/T583/root/04.pdf",
+     "do": [
+      "وقت التخزين المنشور: مايو–يونيو للزريعة ٢–٥ جم"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "FAO · El-Sayed 2013 · Tilapia culture",
+     "url": "https://www.fao.org/fishery/docs/CDrom/T583/root/04.pdf",
+     "do": [
+      "حصاد الدورة: ٥–٧ شهور من التخزين بتوصل ١٥٠–٢٠٠ جم؛ واللي اتخزن أكبر من ٣٠ جم بيوصل ٣٠٠–٤٠٠+ جم في ٦–٩ شهور"
+     ],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "معدل التغذية بيتبع الحرارة والأكسجين. النسب المنشورة للبروتين والأعلاف في تاب العلف والأسعار في السوق.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش مصدر منشور عندي عن الخضرة كعلف للأسماك في النظام ده.",
+    "rows": []
+   },
+   "insects": {
+    "note": "FAO عندها مراجعة عن الحشرات كعلف للأسماك، لكن نسبة الإحلال في عليقة النوع ده مش منشورة عندي.",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/0c0ee783-878a-41c1-9f32-d64ff7e9b",
+    "src": "FAO · insects as feed"
+   },
+   "risks": [
+    {
+     "season": "الصيف",
+     "items": [
+      "المكورات العقدية: سباحة دائرية، عين بارزة، بقع دموية، جسم مقوس غامق — الخطر بيزيد فوق ٢٨–٣٠°م",
+      "أكسجين الفجر المنخفض"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تفريغ الحوض بالكامل وصيد كل الأسماك اللي فيه، بما فيها الأنواع الدخيلة",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "تجفيف قاع الحوض لحد ما تشقق — الصيف أفضل وقت للتجفيف",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "لو مش ممكن تفريغ وتجفيف: تعقيم بمادة قاتلة للأسماك زي مسحوق الكلور (بعدها مش محتاج جير)",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "الجير مش شرط: استخدمه لو حموضة تربة القاع أقل من ٦٫٥، أو القاع طيني جدًا، أو فيه خطر مرض، أو المواد العضوية عالية، أو القلوية الكلية أقل من ٢٥ مجم/لتر",
+      "src": "FAO · Pond conditioning through liming",
+      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e05.htm"
+     },
+     {
+      "t": "السماد العضوي وغير العضوي بعد الجير بـ٦–٧ أيام، مش قبله",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     }
+    ],
+    "rest": "مدة التجفيف نفسها هي الراحة؛ المصدر بيربطها بتشقق القاع مش بعدد أيام ثابت.",
+    "restUrl": "https://www.fao.org/4/ac374e/AC374E05.htm",
+    "extra": "تجفيف وتشميس القاع بيرجّع التربة ويقتل الطفيليات والكائنات الممرضة — وده السبب إن الصيف أنسب وقت للتفريغ.",
+    "extraUrl": "https://www.fao.org/4/ac374e/AC374E05.htm"
+   }
+  },
+  "catfish": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "https://www.fao.org/4/w3595e/w3595e07.htm",
+     "url": "FAO · African catfish",
+     "do": [
+      "الحرارة المثلى للنوع ده: ٢٦–٣٠°م (المصدر في تاب المياه)",
+      "الأكسجين: أقل من ٥ مجم/لتر خطر — راقب الفجر، وفي ٣–٥ قلّل العلف",
+      "قلّل العلف في أيام الحر الشديد وسجّل النافق",
+      "القراميط بتتحمل أكسجين أقل من البلطي، بس التغذية الزايدة في الحر بتزود الأمونيا"
+     ],
+     "cycle": "تخزين وحصاد حسب الحجم المطلوب"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "https://www.fao.org/4/w3595e/w3595e07.htm",
+     "url": "FAO · African catfish",
+     "do": [
+      "الحرارة بتنزل تحت النطاق الأمثل فالنمو بيقل — عدّل العلف على قدر الأكل",
+      "الأسماك اللي بتعيش للشتا بتكبر أكتر في الدورة الجاية (تخزين شتوي)",
+      "القراميط من أكثر الأنواع تحملًا لدرجات الحرارة المنخفضة"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "https://www.fao.org/4/w3595e/w3595e07.htm",
+     "url": "FAO · African catfish",
+     "do": [
+      "وقت التخزين المنشور: مايو–يونيو للزريعة ٢–٥ جم"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "https://www.fao.org/4/w3595e/w3595e07.htm",
+     "url": "FAO · African catfish",
+     "do": [
+      "حصاد الدورة: ٥–٧ شهور من التخزين بتوصل ١٥٠–٢٠٠ جم؛ واللي اتخزن أكبر من ٣٠ جم بيوصل ٣٠٠–٤٠٠+ جم في ٦–٩ شهور"
+     ],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "معدل التغذية بيتبع الحرارة والأكسجين. النسب المنشورة للبروتين والأعلاف في تاب العلف والأسعار في السوق.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش مصدر منشور عندي عن الخضرة كعلف للأسماك في النظام ده.",
+    "rows": []
+   },
+   "insects": {
+    "note": "FAO عندها مراجعة عن الحشرات كعلف للأسماك، لكن نسبة الإحلال في عليقة النوع ده مش منشورة عندي.",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/0c0ee783-878a-41c1-9f32-d64ff7e9b",
+    "src": "FAO · insects as feed"
+   },
+   "risks": [
+    {
+     "season": "الصيف",
+     "items": [
+      "الأمونيا والأكسجين في الأحواض المكثفة"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تفريغ الحوض بالكامل وصيد كل الأسماك اللي فيه، بما فيها الأنواع الدخيلة",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "تجفيف قاع الحوض لحد ما تشقق — الصيف أفضل وقت للتجفيف",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "لو مش ممكن تفريغ وتجفيف: تعقيم بمادة قاتلة للأسماك زي مسحوق الكلور (بعدها مش محتاج جير)",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "الجير مش شرط: استخدمه لو حموضة تربة القاع أقل من ٦٫٥، أو القاع طيني جدًا، أو فيه خطر مرض، أو المواد العضوية عالية، أو القلوية الكلية أقل من ٢٥ مجم/لتر",
+      "src": "FAO · Pond conditioning through liming",
+      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e05.htm"
+     },
+     {
+      "t": "السماد العضوي وغير العضوي بعد الجير بـ٦–٧ أيام، مش قبله",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     }
+    ],
+    "rest": "مدة التجفيف نفسها هي الراحة؛ المصدر بيربطها بتشقق القاع مش بعدد أيام ثابت.",
+    "restUrl": "https://www.fao.org/4/ac374e/AC374E05.htm",
+    "extra": "تجفيف وتشميس القاع بيرجّع التربة ويقتل الطفيليات والكائنات الممرضة — وده السبب إن الصيف أنسب وقت للتفريغ.",
+    "extraUrl": "https://www.fao.org/4/ac374e/AC374E05.htm"
+   }
+  },
+  "carp": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "مفيش أرقام منشورة عندي لعلف المبروك — الخانات فاضية عن قصد.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش مصدر منشور.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور."
+   },
+   "risks": [],
+   "gaps": "دليل المبروك الموسمي لسه ناقص: محتاج مصدر بأرقام تغذية ومواسم. اللي موجود: الأسعار وجدول التنظيف والتجفيف (FAO).",
+   "clean": {
+    "steps": [
+     {
+      "t": "تفريغ الحوض بالكامل وصيد كل الأسماك اللي فيه، بما فيها الأنواع الدخيلة",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "تجفيف قاع الحوض لحد ما تشقق — الصيف أفضل وقت للتجفيف",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "لو مش ممكن تفريغ وتجفيف: تعقيم بمادة قاتلة للأسماك زي مسحوق الكلور (بعدها مش محتاج جير)",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "الجير مش شرط: استخدمه لو حموضة تربة القاع أقل من ٦٫٥، أو القاع طيني جدًا، أو فيه خطر مرض، أو المواد العضوية عالية، أو القلوية الكلية أقل من ٢٥ مجم/لتر",
+      "src": "FAO · Pond conditioning through liming",
+      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e05.htm"
+     },
+     {
+      "t": "السماد العضوي وغير العضوي بعد الجير بـ٦–٧ أيام، مش قبله",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     }
+    ],
+    "rest": "مدة التجفيف نفسها هي الراحة؛ المصدر بيربطها بتشقق القاع مش بعدد أيام ثابت.",
+    "restUrl": "https://www.fao.org/4/ac374e/AC374E05.htm",
+    "extra": "تجفيف وتشميس القاع بيرجّع التربة ويقتل الطفيليات والكائنات الممرضة — وده السبب إن الصيف أنسب وقت للتفريغ.",
+    "extraUrl": "https://www.fao.org/4/ac374e/AC374E05.htm"
+   }
+  },
+  "mullet": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "مفيش أرقام منشورة عندي لعلف البوري — الخانات فاضية عن قصد.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش مصدر منشور.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور."
+   },
+   "risks": [],
+   "gaps": "دليل البوري الموسمي لسه ناقص: محتاج مصدر بأرقام تغذية ومواسم. اللي موجود: الأسعار وجدول التنظيف والتجفيف (FAO).",
+   "clean": {
+    "steps": [
+     {
+      "t": "تفريغ الحوض بالكامل وصيد كل الأسماك اللي فيه، بما فيها الأنواع الدخيلة",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "تجفيف قاع الحوض لحد ما تشقق — الصيف أفضل وقت للتجفيف",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "لو مش ممكن تفريغ وتجفيف: تعقيم بمادة قاتلة للأسماك زي مسحوق الكلور (بعدها مش محتاج جير)",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "الجير مش شرط: استخدمه لو حموضة تربة القاع أقل من ٦٫٥، أو القاع طيني جدًا، أو فيه خطر مرض، أو المواد العضوية عالية، أو القلوية الكلية أقل من ٢٥ مجم/لتر",
+      "src": "FAO · Pond conditioning through liming",
+      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e05.htm"
+     },
+     {
+      "t": "السماد العضوي وغير العضوي بعد الجير بـ٦–٧ أيام، مش قبله",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     }
+    ],
+    "rest": "مدة التجفيف نفسها هي الراحة؛ المصدر بيربطها بتشقق القاع مش بعدد أيام ثابت.",
+    "restUrl": "https://www.fao.org/4/ac374e/AC374E05.htm",
+    "extra": "تجفيف وتشميس القاع بيرجّع التربة ويقتل الطفيليات والكائنات الممرضة — وده السبب إن الصيف أنسب وقت للتفريغ.",
+    "extraUrl": "https://www.fao.org/4/ac374e/AC374E05.htm"
+   }
+  },
+  "shrimp": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "https://aquafeedgermany.de/ar/knowledge/water-quality/",
+     "url": "Aquafeed Germany · جدول جودة المياه",
+     "do": [
+      "الحرارة المثلى للنوع ده: ٢٨–٣٠°م (المصدر في تاب المياه)",
+      "الأكسجين: أقل من ٥ مجم/لتر خطر — راقب الفجر، وفي ٣–٥ قلّل العلف",
+      "قلّل العلف في أيام الحر الشديد وسجّل النافق",
+      "الجمبري حساس جدًا لتقلب الحرارة والأكسجين — أي هبوط مفاجئ بيعمل نفوق"
+     ],
+     "cycle": "دورة حسب الحجم (جامبو/كبير)"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "https://aquafeedgermany.de/ar/knowledge/water-quality/",
+     "url": "Aquafeed Germany · جدول جودة المياه",
+     "do": [
+      "الحرارة بتنزل تحت النطاق الأمثل فالنمو بيقل — عدّل العلف على قدر الأكل",
+      "الأسماك اللي بتعيش للشتا بتكبر أكتر في الدورة الجاية (تخزين شتوي)",
+      "تحت ٢٨°م النمو بيقل بشكل واضح"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "https://aquafeedgermany.de/ar/knowledge/water-quality/",
+     "url": "Aquafeed Germany · جدول جودة المياه",
+     "do": [
+      "وقت التخزين المنشور: مايو–يونيو للزريعة ٢–٥ جم"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "https://aquafeedgermany.de/ar/knowledge/water-quality/",
+     "url": "Aquafeed Germany · جدول جودة المياه",
+     "do": [
+      "حصاد الدورة: ٥–٧ شهور من التخزين بتوصل ١٥٠–٢٠٠ جم؛ واللي اتخزن أكبر من ٣٠ جم بيوصل ٣٠٠–٤٠٠+ جم في ٦–٩ شهور"
+     ],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "معدل التغذية بيتبع الحرارة والأكسجين. النسب المنشورة للبروتين والأعلاف في تاب العلف والأسعار في السوق.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش مصدر منشور عندي عن الخضرة كعلف للأسماك في النظام ده.",
+    "rows": []
+   },
+   "insects": {
+    "note": "FAO عندها مراجعة عن الحشرات كعلف للأسماك، لكن نسبة الإحلال في عليقة النوع ده مش منشورة عندي.",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/0c0ee783-878a-41c1-9f32-d64ff7e9b",
+    "src": "FAO · insects as feed"
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "جودة المياه أهم من العلف: حرارة، أكسجين، ملوحة"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تفريغ الحوض بالكامل وصيد كل الأسماك اللي فيه، بما فيها الأنواع الدخيلة",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "تجفيف قاع الحوض لحد ما تشقق — الصيف أفضل وقت للتجفيف",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "لو مش ممكن تفريغ وتجفيف: تعقيم بمادة قاتلة للأسماك زي مسحوق الكلور (بعدها مش محتاج جير)",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     },
+     {
+      "t": "الجير مش شرط: استخدمه لو حموضة تربة القاع أقل من ٦٫٥، أو القاع طيني جدًا، أو فيه خطر مرض، أو المواد العضوية عالية، أو القلوية الكلية أقل من ٢٥ مجم/لتر",
+      "src": "FAO · Pond conditioning through liming",
+      "url": "https://www.fao.org/fishery/static/FAO_Training/FAO_Training/General/x6709e/x6709e05.htm"
+     },
+     {
+      "t": "السماد العضوي وغير العضوي بعد الجير بـ٦–٧ أيام، مش قبله",
+      "src": "FAO · Fish culture manual",
+      "url": "https://www.fao.org/4/ac374e/AC374E05.htm"
+     }
+    ],
+    "rest": "مدة التجفيف نفسها هي الراحة؛ المصدر بيربطها بتشقق القاع مش بعدد أيام ثابت.",
+    "restUrl": "https://www.fao.org/4/ac374e/AC374E05.htm",
+    "extra": "تجفيف وتشميس القاع بيرجّع التربة ويقتل الطفيليات والكائنات الممرضة — وده السبب إن الصيف أنسب وقت للتفريغ.",
+    "extraUrl": "https://www.fao.org/4/ac374e/AC374E05.htm"
+   }
+  },
+  "pigeon": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+     "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm",
+     "do": [
+      "أحواض الاستحمام تتغير ٣ مرات في الأسبوع في الصيف، في فترة الظهيرة",
+      "الواجهة الخشبية بشرائح متباعدة بتجدد الهوا وبتدخل إضاءة طبيعية — سيبها مفتوحة من غير ما تعمل تيار هوا مباشر",
+      "أرضية الحظيرة ناعمة ملساء وسهلة التنظيف، والمسكن مرفوع ٦٠ سم على الأقل عن الأرض عشان يفضل جاف",
+      "مياه شرب نظيفة باستمرار (المساقي المستخدمة: صينية مستديرة بقضبان معدنية)"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+     "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm",
+     "do": [
+      "الاستحمام مرة كل أسبوعين في الشتاء، وفي فترة الظهيرة برضه",
+      "السقف لازم يكون عازل وبارز عن الحيطة ١٥ سم على الأقل عشان المطر يبعد عن الحوائط، ومتدرج للخلف",
+      "الفقس بيتأخر يوم في الشتاء عن ١٧ يوم المعتادة",
+      "أرضية جافة: المسكن مرفوع والتهوية مستمرة من غير تيار مباشر"
+     ],
+     "cycle": "حضانة ١٧ يوم من وضع البيضة التانية (١٨ في الشتاء)"
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "النشرة بتقول التغذية مرتين يوميًا: مرة في الصبح البدري ومرة في وقت العصر، وبكمية تسمح للطير ياخد حاجته. نسب خلطة الحبوب من تقسيمة المعلف المنشورة: ذرة ٣٠٪ · فول ٣٠٪ · قمح ٢٢٪ · ذرة شامية ١٨٪. الكمية اليومية للطير مش منشورة كرقم عندي.",
+    "rows": [
+     {
+      "season": "الصبح البدري",
+      "amount": "وجبة أولى",
+      "why": "توقيت منشور في النشرة"
+     },
+     {
+      "season": "وقت العصر",
+      "amount": "وجبة تانية",
+      "why": "توقيت منشور في النشرة"
+     }
+    ]
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة لإحلال الخضرة في علف الحمام في النشرة اللي عندي.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عندي عن الحشرات كعلف للحمام؛ الحمام بطبيعته بياخد حبوب أساسًا."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "الكوكسيديا (Eimeria columbarum): إسهال مائي وهزال وفقدان لمعان الريش — من أخطر أمراض الحمام في النشرة",
+      "الديدان المستديرة والخيطية: انطواء الطير وانفراده وعدم رغبته في الطيران",
+      "الرشاشيات (Aspergillus fumigatus): إصابة تنفسية ببقع مصفرة",
+      "قرح الفم/الحلق: النشرة بتذكر علاج بالمترونيدازول — راجع الطبيب قبل أي دوا"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "نظافة الأرضية وإزالة أي علف متبقي (النشرة بتشدد على نظافة الأرضية لو العلف بينثر عليها)",
+      "src": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+      "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+     }
+    ],
+    "rest": "مفيش مدة راحة منشورة بين دورات الحمام في النشرة؛ الحمام بيربى أزواج مستمرة.",
+    "extra": "الأعشاش وحدات مستقلة ٣–٦ صناديق قابلة للفك، وارتفاع الصندوق عن الأرض ٥٠–٥٥ سم — بيسهل التنظيف والصيانة."
+   },
+   "symptoms": {
+    "note": "مساعدة على التفكير، مش تشخيص. الأسباب من نشرة الإرشاد الزراعي المصرية لتربية الحمام.",
+    "items": [
+     {
+      "id": "diarr",
+      "t": "إسهال مائي مع هزال وفقدان لمعان الريش وامتناع عن الأكل",
+      "causes": [
+       {
+        "n": "الكوكسيديا (Eimeria columbarum)",
+        "s": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+        "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+       }
+      ]
+     },
+     {
+      "id": "alone",
+      "t": "انطواء الطير بعيد عن الأفراد وعدم رغبة في الطيران",
+      "causes": [
+       {
+        "n": "الديدان المستديرة",
+        "s": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+        "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+       },
+       {
+        "n": "الديدان الخيطية",
+        "s": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+        "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+       }
+      ]
+     },
+     {
+      "id": "mouth",
+      "t": "قرح أو تقرحات في الفم أو الحلق",
+      "causes": [
+       {
+        "n": "إصابة الفم/الحلق (النشرة بتذكر علاجها بالمترونيدازول ٤٠٪)",
+        "s": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+        "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+       }
+      ]
+     },
+     {
+      "id": "resp",
+      "t": "أعراض تنفسية مع بقع مصفرة",
+      "causes": [
+       {
+        "n": "الرشاشيات (Aspergillus fumigatus)",
+        "s": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة تربية الحمام رقم ٩٢٥",
+        "url": "http://www.vercon.sci.eg/indexUI/uploaded/Hamam925/hamam.htm"
+       }
+      ]
+     }
+    ],
+    "first": "اعزل الطير المصاب، نظّف الأرضية، ومية شرب نظيفة. النشرة بتذكر أدوية بأسماء وجرعات؛ ما تستخدمش دوا من غير ما الطبيب يراجع الجرعة وفترة السحب.",
+    "vetRule": "كلّم الطبيب لو: إسهال مستمر أكتر من يومين، أو هزال واضح، أو نفوق، أو قرح في الفم، أو أعراض تنفسية. الحمام بيخبي المرض لحد ما يتعب جدًا.",
+    "disclaimer": "مفيش جرعات هنا. أي دوا في النشرة اتنشر لظروف معينة — الجرعة والسحب قرار الطبيب."
+   }
+  },
+  "duck": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "وزارة الزراعة · معهد بحوث الإنتاج الحيواني · نشرة البط المسكوفي رقم ١٠٠٨",
+     "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=100820051",
+     "do": [
+      "البط المسكوفي معروف بمقاومة عالية للحرارة (اتساع الصدر بيساعد التنفس في الجو الحار)",
+      "التحضين بياخد ١٠–٢٠ يوم حسب الموسم، وبعدها نقل لحجرة التسمين",
+      "البط بيشرب مية كتير جدًا: لازم صرف في الحظيرة عشان المية الزايدة ما تفضلش على الأرض",
+      "زرق البط نسبة رطوبته عالية — جففه قبل ما تستخدمه في التسميد أو تغذية الأسماك"
+     ],
+     "cycle": "تحضين ١٠–٢٠ يوم + تسمين ٣–٤ شهور حسب الوزن المطلوب"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "وزارة الزراعة · معهد بحوث الإنتاج الحيواني · نشرة البط المسكوفي رقم ١٠٠٨",
+     "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=100820051",
+     "do": [
+      "الحرارة داخل العنبر في مستوى الطيور ما تقلش عن ٢٥°م (ويفضل ٢٨°م)، والاستقبال في الحضانة على ٣٥°م وتنقص ٠٫٥°م كل يوم",
+      "منع التيارات الهوائية في فترة الحضانة مع استمرار هواء متجدد",
+      "سقف العنبر ٣ متر على الأقل عن الأرضية"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "النشرة فيها جدول تغذية أسبوعي من عمر أسبوع لعشرة أسابيع، منفصل للذكور والإناث، وفي نسختين للصيف والشتاء. الأرقام مش منقولة هنا لأن الجدول في الملف مستخرج بأعمدة ملخبطة؛ راجعها في النشرة نفسها. اللي مؤكد من النشرة: العلف بيزيد مع العمر، والذكور بتاخد أكتر من الإناث، والبط في إنتاج البيض بياخد حوالي ٢٠٠ جم عليقة في اليوم كمتوسط.",
+    "rows": [
+     {
+      "season": "حتى ١٠ أسابيع",
+      "amount": "جدول أسبوعي (صيف/شتاء)",
+      "why": "برنامج التربية المنشور في النشرة"
+     },
+     {
+      "season": "إنتاج البيض",
+      "amount": "~٢٠٠ جم/طائر/يوم",
+      "why": "متوسط منشور في النشرة"
+     }
+    ]
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة عندي لإحلال الخضرة أو البرسيم في علف البط.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عندي عن الحشرات كعلف للبط. البط في الأحواض بياخد من الطبيعة لكن ده مش رقم علف."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "الأرضية المبلولة: البط بينثر مية كتير، وده بيزود الرطوبة والأمراض — الصرف أهم بند",
+      "التيارات الهوائية في الحضانة",
+      "الحرارة تحت ٢٥°م في مستوى الطيور"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تطهير العنابر بين الدورات (النشرة فيها قسم كامل للإجراءات المتبعة)",
+      "src": "وزارة الزراعة · معهد بحوث الإنتاج الحيواني · نشرة البط المسكوفي رقم ١٠٠٨",
+      "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=100820051"
+     }
+    ],
+    "rest": "مفيش مدة راحة رقمية منشورة في النشرة.",
+    "extra": "معالف بمعدل معلفة لكل ٥٠ كتكوت في الحضانة، وتوصل ١٠ سم لكل طائر بعد كده. دفاية لكل ٣٠٠ طائر، وإضاءة ١٧ وات/م² في الحضانة و٥ وات/م² بعدها."
+   }
+  },
+  "quail": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة رعاية وتربية السمان",
+     "url": "https://misrelzraea.com/wp-content/uploads/2024/03/%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%86-53_compressed.pdf",
+     "do": [
+      "عمق الفرشة ٢–٤ سم في الصيف (٣–٥ سم في الشتا)",
+      "كثافة الحضانة على الأرض ١٦٠ طائر/م² حتى ١٤ يوم، وبعدها تنزل للنص",
+      "تهوية بمراوح شفط"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "وزارة الزراعة · الإدارة المركزية للإرشاد الزراعي · نشرة رعاية وتربية السمان",
+     "url": "https://misrelzraea.com/wp-content/uploads/2024/03/%D8%A7%D9%84%D8%B3%D9%85%D8%A7%D9%86-53_compressed.pdf",
+     "do": [
+      "عمق الفرشة ٣–٥ سم",
+      "الإضاءة مستمرة أول ٣ أيام"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "معدل استهلاك العلف المنشور في النشرة: الأسبوع الثاني ٧ جم/يوم، الثالث ١٤ جم، الأسابيع ٣–٤ ٢٠ جم، الأسابيع ٥–٦ ٢٥ جم، والبياض ٣٠–٣٥ جم.",
+    "rows": [
+     {
+      "season": "أسبوع ٢",
+      "amount": "٧ جم/يوم",
+      "why": "جدول الاستهلاك في النشرة"
+     },
+     {
+      "season": "أسبوع ٣",
+      "amount": "١٤ جم/يوم",
+      "why": "جدول الاستهلاك في النشرة"
+     },
+     {
+      "season": "أسابيع ٣–٤",
+      "amount": "٢٠ جم/يوم",
+      "why": "جدول الاستهلاك في النشرة"
+     },
+     {
+      "season": "أسابيع ٥–٦",
+      "amount": "٢٥ جم/يوم",
+      "why": "جدول الاستهلاك في النشرة"
+     },
+     {
+      "season": "بياض",
+      "amount": "٣٠–٣٥ جم/يوم",
+      "why": "جدول الاستهلاك في النشرة"
+     }
+    ]
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة للخضرة في علف السمان.",
+    "rows": []
+   },
+   "insects": {
+    "note": "النشرة بتحذر من الافتراس في القطعان اللي على سلك وبتوصي بزيادة الحصى والألياف والبروتين — مش عن الحشرات كعلف."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "الافتراس (كانيباليزم) في التربية على سلك: النشرة بتوصي بزيادة الحصى والألياف والبروتين والتأكد من توفر ملح الطعام",
+      "تزنخ العليقة: لازم مضاد أكسدة وتخزين سليم"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [],
+    "rest": "",
+    "extra": "النشرة فيها إجراءات نظافة وتطهير للعنبر — راجعها قبل بدء دورة جديدة."
+   }
+  },
+  "rabbit": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "معهد بحوث الإنتاج الحيواني · تربية الأرانب ورعايتها",
+     "url": "https://chickcliniceg.com/pdf/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D9%86%D8%A8%20%D9%88%D8%B1%D8%B9%D8%A7%D9%8A%D8%AA%D9%87%D8%A7.pdf",
+     "do": [
+      "حماية الأرانب من أشعة الشمس المباشرة",
+      "الحرارة بتقلل الأكل: المصدر بيقول الغذاء المأكول بيقل ١٨٪ لما الحرارة تطلع من ٢٢ لـ ٣٠°م — راقب الوزن في الموجات الحارة",
+      "تهوية جيدة وتخلص من الأمونيا والرطوبة الزايدة"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "معهد بحوث الإنتاج الحيواني · تربية الأرانب ورعايتها",
+     "url": "https://chickcliniceg.com/pdf/%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D9%86%D8%A8%20%D9%88%D8%B1%D8%B9%D8%A7%D9%8A%D8%AA%D9%87%D8%A7.pdf",
+     "do": [
+      "حماية من مياه الأمطار والتيارات الهوائية الباردة",
+      "إضاءة مناسبة صيفًا وشتاءً"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "العلف المحبب أفضل من الناعم: الأرانب بتفضله، والناعم بيسبب مشاكل أهمها التهاب الأمعاء. مفيش كمية يومية منشورة في المصدر اللي عندي.",
+    "rows": [
+     {
+      "season": "طول السنة",
+      "amount": "علف محبب",
+      "why": "المصدر: الناعم بيسبب مشاكل هضمية والأرانب بتفضل المحبب"
+     }
+    ]
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة عندي لإحلال البرسيم أو الخضرة في علف الأرانب.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عندي عن الحشرات كعلف للأرانب."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "حرارة فوق ٣٠°م: الأكل بيقل والنمو بيقف",
+      "الأعداء الطبيعية: الفئران والقطط والكلاب والعرس",
+      "الرطوبة والأمونيا في العنبر"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [],
+    "rest": "",
+    "extra": "قفص التربية: عرض ٥٠–٦٠ سم، طول ١٢٠–١٤٠ سم، حجرة تربية ٤٠–٥٠ سم، ارتفاع ٥٠–٦٠ سم، والقاعدة بتسمح بمرور البول والزبل بره البوكس."
+   }
+  },
+  "turkey": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "بوابة الزراعة · تربية الرومي في مصر (مقال مستند لمراجع، أكتوبر ٢٠٢٦)",
+     "url": "https://alzira3a.com/?p=199782",
+     "do": [
+      "تهوية جيدة للتخلص من الأمونيا — الرومي حساس جدًا للتهوية",
+      "فرشة نشارة خشب أو تبن بسمك ٥–١٠ سم لامتصاص الرطوبة وحماية الأرجل"
+     ],
+     "cycle": "من التحضين للتسويق؛ التحضين أول ٤ أسابيع هي أخطر مرحلة"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "بوابة الزراعة · تربية الرومي في مصر (مقال مستند لمراجع، أكتوبر ٢٠٢٦)",
+     "url": "https://alzira3a.com/?p=199782",
+     "do": [
+      "حرارة التحضين تبدأ ٣٥–٣٧°م وتنزل درجتين كل أسبوع لحد ٢١–٢٤°م",
+      "إضاءة مستمرة في البداية لتشجيع الأكل والشرب (الرومي ضعيف الرؤية وبطيء التعلم في أول أيام)"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "الرومي محتاج بروتين أعلى بكتير من التسمين العادي، والتغذية ٣ مراحل: بادئ (يوم–٤ أسابيع) بروتين ٢٦–٢٨٪ وطاقة ٢٨٠٠ ك.ك/كجم؛ نامي (٥–١٠ أسابيع) بروتين ٢٢–٢٤٪ وطاقة ٢٩٠٠–٣٠٠٠؛ ناهي (١١ أسبوع للتسويق) بروتين ١٦–١٨٪ وطاقة ٣١٠٠–٣٢٠٠.",
+    "rows": [
+     {
+      "season": "بادئ · ٠–٤ أسابيع",
+      "amount": "بروتين ٢٦–٢٨٪",
+      "why": "بناء العضلات والهيكل"
+     },
+     {
+      "season": "نامي · ٥–١٠ أسابيع",
+      "amount": "بروتين ٢٢–٢٤٪",
+      "why": "طاقة أعلى وبروتين أقل"
+     },
+     {
+      "season": "ناهي · ١١ أسبوع+",
+      "amount": "بروتين ١٦–١٨٪",
+      "why": "ترسيب دهن وجودة لحم"
+     }
+    ]
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة عندي لإحلال الخضرة في علف الرومي.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عندي عن الحشرات كعلف للرومي."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "الرأس الأسود (Blackhead): أخطر أمراض الرومي الطفيلية — ما تربيش فراخ ورومي في نفس المكان",
+      "النيوكاسل: أعراض تنفسية وعصبية ونفوق عالي",
+      "التهاب الأنف والقصبة الهوائية (TRT): تورم في الجيوب الأنفية والوش",
+      "الكوليرا: نفوق مفاجئ وتورم في الداليات وإسهال",
+      "جدري الطيور: بثور وقشور على الرأس والرقبة"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تطهير العنبر بين الدورات + برنامج تحصين استرشادي: هتشنر (B1) تقطير في العين أو مية الشرب يوم ٧، TRT تقطير/رش يوم ١٤، لاسوتا في المية يوم ٢١، جدري الطيور وخز في غشاء الجناح ٤–٦ أسابيع، كوليرا لقاح ميت تحت جلد الرقبة ٨ أسابيع، نيوكاسل ميت عضلي ١٠ أسابيع",
+      "src": "بوابة الزراعة · تربية الرومي في مصر (مقال مستند لمراجع، أكتوبر ٢٠٢٦)",
+      "url": "https://alzira3a.com/?p=199782"
+     }
+    ],
+    "rest": "مفيش مدة راحة رقمية منشورة في المقال اللي عندي.",
+    "extra": "البرنامج الاسترشادي بيتغير من مزرعة لمزرعة حسب الوبائية في المنطقة — راجعه مع الطبيب."
+   }
+  },
+  "sheep": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "وزارة الزراعة · إنتاج ورعاية الأغنام · نشرة ٨٠٦",
+     "url": "http://www.vercon.sci.eg/indexUI/uploaded/sheep/sheep.htm",
+     "do": [
+      "في غياب البرسيم (الصيف): النعجة بتاخد ١٫٥ كجم دريس لو متوفر + تبن، أو ١ كجم دراوة مقطعة + إكساب، أو ٥٠٠ جم دريس + ٥٠٠ جم تبن + ٧٥٠ جم علف مركز",
+      "الحبوب المستخدمة: ذرة، شعير، ذرة مكانس، أو مخلفات المطاحن (ردة ناعمة) بكميات محدودة"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "وزارة الزراعة · إنتاج ورعاية الأغنام · نشرة ٨٠٦",
+     "url": "http://www.vercon.sci.eg/indexUI/uploaded/sheep/sheep.htm",
+     "do": [
+      "موسم البرسيم: البرسيم أساس العليقة (النشرة بتربط موسم البيع بفترة البرسيم)"
+     ],
+     "cycle": "القطيع الطاير: شراء حملان وتسمين وبيع — ممكن ٤ دورات في السنة"
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "وزارة الزراعة · إنتاج ورعاية الأغنام · نشرة ٨٠٦",
+     "url": "http://www.vercon.sci.eg/indexUI/uploaded/sheep/sheep.htm",
+     "do": [
+      "بعد موسم الربيع/البرسيم بتتعرض الحملان في السوق — ده وقت الشراء للتسمين"
+     ],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "النشرة بتفصّل عليقة النعجة في وجود البرسيم وفي غيابه (الصيف). نسب العليقة بتتغير حسب وزن الحيوان وحالته، والأرقام اللي فوق للنعجة.",
+    "rows": [
+     {
+      "season": "الصيف · بدون برسيم",
+      "amount": "١٫٥ كجم دريس + تبن",
+      "why": "بديل البرسيم في النشرة"
+     },
+     {
+      "season": "الصيف · بديل تاني",
+      "amount": "١ كجم دراوة + إكساب",
+      "why": "بديل منشور"
+     },
+     {
+      "season": "الصيف · بديل تالت",
+      "amount": "٥٠٠ جم دريس + ٥٠٠ جم تبن + ٧٥٠ جم علف مركز",
+      "why": "بديل منشور"
+     }
+    ]
+   },
+   "green": {
+    "note": "البرسيم أساس التغذية في موسمه والنشرة بتبني العليقة عليه؛ نسبة الإحلال في الخلطة مش منشورة كرقم.",
+    "rows": [
+     {
+      "season": "موسم البرسيم",
+      "amount": "أساس العليقة",
+      "why": "النشرة بتبني عليقة الشتا على البرسيم"
+     }
+    ]
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عن الحشرات كعلف للأغنام."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "سوء التهوية: خمول وكحة والتهابات رئوية وانتشار طفيليات وكوكسيديا الحملان — النشرة بتعتبره علامة على مسكن سيئ",
+      "التطهير الدوري للأحواض والأدوات وتقسيم الحيوانات لمجاميع متجانسة"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [
+     {
+      "t": "تطهير دوري للأحواض والأدوات",
+      "src": "وزارة الزراعة · إنتاج ورعاية الأغنام · نشرة ٨٠٦",
+      "url": "http://www.vercon.sci.eg/indexUI/uploaded/sheep/sheep.htm"
+     },
+     {
+      "t": "تقسيم الحيوانات لمجاميع متنسقة الأعمار والأوزان",
+      "src": "وزارة الزراعة · إنتاج ورعاية الأغنام · نشرة ٨٠٦",
+      "url": "http://www.vercon.sci.eg/indexUI/uploaded/sheep/sheep.htm"
+     }
+    ],
+    "rest": "مفيش مدة راحة منشورة بين دورات التسمين.",
+    "extra": "تركيب القطيع المنشور: ٦٠٪ إناث ناضجة ٢–٧ سنوات، ١٥٪ إناث ١–٢ سنة، والباقي إحلال — عشان القطيع يجدد نفسه."
+   }
+  },
+  "calf": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "وزارة الزراعة · تسمين العجول · نشرة ٣٣٧",
+     "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=33720031",
+     "do": [
+      "بعد انتهاء موسم البرسيم: ابدأ بـ٣ كجم علف تسمين + ٢ كجم دريس + ٢٫٥ كجم تبن، وزوّد ٠٫٢٥ كجم علف و٠٫٢٥ كجم تبن كل شهر لحد ٤٫٥ كجم علف + ٤ كجم تبن في آخر فترة التسمين"
+     ],
+     "cycle": "التسمين بيبدأ عند عمر سنة تقريبًا ووزن ١٨٠–٢٠٠ كجم"
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "وزارة الزراعة · تسمين العجول · نشرة ٣٣٧",
+     "url": "http://www.vercon.sci.eg/extpub/Book.asp?TitleV=33720031",
+     "do": [
+      "موسم البرسيم: العليقة بتتبني على البرسيم (النشرة بتقارن بين عليقة البرسيم وعليقة الصيف)"
+     ],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "النشرة بتفصّل عليقة التسمين بالكيلو حسب الموسم. الأرقام اللي فوق هي الليلة الصيفية بعد البرسيم مع الزيادة الشهرية المنشورة.",
+    "rows": [
+     {
+      "season": "بداية الصيف",
+      "amount": "٣ علف + ٢ دريس + ٢٫٥ تبن (كجم)",
+      "why": "عليقة النشرة بعد البرسيم"
+     },
+     {
+      "season": "نهاية التسمين",
+      "amount": "٤٫٥ علف + ٤ تبن (كجم)",
+      "why": "بعد زيادة ٠٫٢٥ كجم شهريًا"
+     }
+    ]
+   },
+   "green": {
+    "note": "البرسيم أساس عليقة موسمه في النشرة. نسبة الإحلال في الخلطة مش منشورة كرقم.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور عن الحشرات كعلف للعجول."
+   },
+   "risks": [
+    {
+     "season": "طول السنة",
+     "items": [
+      "كل ما الحيوان يكبر تقل كفاءة تحويل الغذاء وتزيد العليقة الحافظة — عشان كده التسمين بيبدأ من عمر سنة",
+      "التسمين في حيوانات كبيرة السن بيحوّل الأكل لدهن مش لحم"
+     ]
+    }
+   ],
+   "clean": {
+    "steps": [],
+    "rest": "",
+    "extra": "النشرة فيها تفاصيل رعاية عجول التسمين — راجعها قبل بدء دورة."
+   }
+  },
+  "goat": {
+   "seasons": [
+    {
+     "name": "الصيف",
+     "months": "يونيو–سبتمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الشتاء",
+     "months": "ديسمبر–فبراير",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الخريف",
+     "months": "أكتوبر–نوفمبر",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    },
+    {
+     "name": "الربيع",
+     "months": "مارس–مايو",
+     "src": "",
+     "url": "",
+     "do": [],
+     "cycle": ""
+    }
+   ],
+   "feed": {
+    "note": "المصدر اللي عندي (نشرة الإرشاد عن الماعز) صفحته مختصرة ومفيهاش جدول عليقة بأرقام. ما بحطش أرقام من غير مصدر.",
+    "rows": []
+   },
+   "green": {
+    "note": "مفيش نسبة منشورة عندي لإحلال الخضرة في علف الماعز.",
+    "rows": []
+   },
+   "insects": {
+    "note": "مفيش مصدر منشور."
+   },
+   "risks": [],
+   "clean": {
+    "steps": [],
+    "rest": "",
+    "extra": ""
+   },
+   "gaps": "دليل الماعز لسه ناقص: محتاج نشرة إرشادية كاملة بأرقام عليقة ومواسم. اللي موجود دلوقتي في التطبيق: الأسعار والسجل والدراسة."
   }
  }
 }
