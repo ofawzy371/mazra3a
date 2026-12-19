@@ -210,12 +210,35 @@
   function doseAnswer(q) {
     if (intent(q) !== 'med') return null;
     var all = search(q, 8).filter(function (x) { return x.d.k === 'med'; });
-    if (!all.length) return null;
+    if (!all.length) return { html: '<p><b>مفيش أدوية مسجلة للنوع ده في البرنامج.</b></p><p class="note">اتأكد مع الطبيب البيطري قبل أي دوا.</p>', stop: true };
     var words = tokens(q).filter(function (w) { return w.length > 4; });
-    var named = build().filter(function (d) { return d.k === 'med' && words.some(function (w) { return d.n.indexOf(w.slice(0, 4)) >= 0; }); }).map(function (d) { return { d: d }; });
-    var list = (named.length ? named : all).slice(0, 4);
-    var head = named.length ? '<p><b>من البرنامج:</b></p>' : '<p><b>الدوا اللي سألت عنه مش مسجل بالاسم في البرنامج. اللي مسجل للنوع ده:</b></p>';
-    return { html: head + list.map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('') + '<p class="note">دي أرقام منشورة جوه التطبيق. الجرعة النهائية وفترة السحب قرار الطبيب.</p>' };
+    var named = build().filter(function (d) {
+      if (d.k !== 'med') return false;
+      var prod = norm(String(d.t).split('·')[0]);
+      return words.some(function (w) { return prod.indexOf(w.slice(0, 4)) >= 0; });
+    }).map(function (d) { return { d: d }; });
+    if (!named.length) {
+      return {
+        html: '<p><b>الدوا ده مش مسجل في البرنامج.</b></p><p class="note">الأرقام (جرعة/مدة/فترة سحب) مش هتتجاب من برّه — لازم تكون من نشرة معتمدة أو الطبيب. اللي مسجل للنوع ده في البرنامج:</p>' +
+          all.slice(0, 3).map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('') +
+          '<p class="note">اتأكد مع الطبيب البيطري من اسم العبوة وتركيزها وفترة السحب.</p>',
+        stop: true
+      };
+    }
+    var sp = speciesIn(q), spName = sp ? sp.name : '';
+    var mine = spName ? named.filter(function (x) { return x.d.s.indexOf(spName) === 0; }) : named;
+    var others = spName ? named.filter(function (x) { return x.d.s.indexOf(spName) !== 0; }) : [];
+    function rows(list, n) { return list.slice(0, n).map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join(''); }
+    if (!mine.length && others.length) {
+      return { html: '<p><b>الدوا ده مسجل في البرنامج لنوع تاني، مش لـ' + esc(spName || 'النوع ده') + '.</b></p>' + rows(others, 2) +
+        '<p class="note">مسجل لـ' + esc(spName || 'النوع ده') + ':</p>' + rows(all, 3) +
+        '<p class="note">ما تنقلش جرعة أو فترة سحب من نوع لنوع. اتأكد مع الطبيب البيطري.</p>', stop: true };
+    }
+    var matchedHere = mine.some(function (x) { var prod = norm(String(x.d.t).split('·')[0]); return words.some(function (w) { return prod.indexOf(w.slice(0, 4)) >= 0; }); });
+    if (!matchedHere) {
+      return { html: '<p><b>الدوا ده مش مسجل للـ' + esc(spName || 'نوع ده') + ' في البرنامج.</b></p><p class="note">الأرقام (جرعة/مدة/فترة سحب) مش هتتجاب من برّه — من نشرة معتمدة أو الطبيب. اللي مسجل للنوع ده:</p>' + rows(all, 3) + '<p class="note">اتأكد مع الطبيب البيطري من اسم العبوة وتركيزها وفترة السحب.</p>', stop: true };
+    }
+    return { html: '<p><b>من البرنامج:</b></p>' + rows(mine, 3) + '<p class="note">أرقام منشورة جوه التطبيق. الجرعة النهائية وفترة السحب قرار الطبيب.</p>' };
   }
   function feedAnswer(q) {
     var m = norm(q).match(/(\d[\d.,]*)/);
@@ -265,33 +288,42 @@
       'أي جرعة دواء أو سعر مش موجود في البيانات: قوله ووضّح إنه لازم يتأكد مع الطبيب البيطري أو من السوق. ' +
       'لو السؤال ناقص معلومة أساسية (عدد الطيور، الوزن، النوع) اسأل سؤال توضيح واحد بس قبل الجواب. مفيش حشو.';
   }
-  function callModel(q) {
+  function callOne(id, q) {
     var st = settings();
-    var list = [st.provider].concat(['flm', 'kilo', 'freeai'].filter(function (x) { return x !== st.provider; }));
-    if (st.provider === 'openrouter' && !st.key) list = ['flm', 'kilo', 'freeai'];
-    var body0 = { messages: [{ role: 'system', content: prompt(q) }, { role: 'user', content: ctxFor(q) + '\n\nالسؤال: ' + q }], max_tokens: 1400, stream: false, temperature: 0.4 };
-    function attempt(id) {
-      var body = JSON.parse(JSON.stringify(body0)), hdr = { 'Content-Type': 'application/json' };
-      if (id === 'kilo') body.model = 'kilo-auto/free';
-      if (id === 'openrouter') { body.model = st.model; hdr.Authorization = 'Bearer ' + st.key; }
-      return fetch(URLS[id], { method: 'POST', headers: hdr, body: JSON.stringify(body), signal: AbortSignal.timeout(id === 'openrouter' ? 25000 : 15000) })
-        .then(function (r) { if (!r.ok) throw Error('http' + r.status); return r.text(); })
-        .then(function (raw) {
-          try { var j = JSON.parse(raw), c = j && j.choices && j.choices[0], t = c && (c.message ? c.message.content : c.text); if (t && String(t).trim()) return { text: String(t).trim(), via: id }; } catch (e) {}
-          var txt = raw.split('\n').filter(function (l) { return l.indexOf('data:') === 0; }).map(function (l) { try { var j = JSON.parse(l.slice(5)); return (j.choices && j.choices[0] && j.choices[0].delta && j.choices[0].delta.content) || ''; } catch (e) { return ''; } }).join('');
-          if (txt.trim()) return { text: txt.trim(), via: id };
-          throw Error('empty');
-        });
-    }
-    return new Promise(function (resolve, reject) {
-      var done = false, fails = 0;
-      list.forEach(function (id) {
-        attempt(id).then(function (r) { if (!done) { done = true; resolve(r); } })
-          .catch(function () { fails++; if (fails === list.length && !done) { done = true; reject(new Error('all')); } });
+    var body = { messages: [{ role: 'system', content: prompt(q) }, { role: 'user', content: ctxFor(q) + '\n\nالسؤال: ' + q }], max_tokens: 1400, stream: false, temperature: 0.4 };
+    var hdr = { 'Content-Type': 'application/json' };
+    if (id === 'kilo') body.model = 'kilo-auto/free';
+    if (id === 'openrouter') { body.model = st.model; hdr.Authorization = 'Bearer ' + st.key; }
+    return fetch(URLS[id], { method: 'POST', headers: hdr, body: JSON.stringify(body), signal: AbortSignal.timeout(id === 'openrouter' ? 30000 : 20000) })
+      .then(function (r) { if (!r.ok) throw Error('http' + r.status); return r.text(); })
+      .then(function (raw) {
+        try { var j = JSON.parse(raw), c = j && j.choices && j.choices[0], t = c && (c.message ? c.message.content : c.text); if (t && String(t).trim()) return { text: String(t).trim(), via: id }; } catch (e) {}
+        var txt = raw.split('\n').filter(function (l) { return l.indexOf('data:') === 0; }).map(function (l) { try { var j = JSON.parse(l.slice(5)); return (j.choices && j.choices[0] && j.choices[0].delta && j.choices[0].delta.content) || ''; } catch (e) { return ''; } }).join('');
+        if (txt.trim()) return { text: txt.trim(), via: id };
+        throw Error('empty');
       });
-    });
+  }
+  function callModel(q, alt) {
+    var st = settings();
+    var chosen = st.provider;
+    if (chosen === 'openrouter' && !st.key) return Promise.reject(new Error('nokey'));
+    if (alt) {
+      var list = ['flm', 'kilo', 'freeai'].filter(function (x) { return x !== chosen; });
+      return new Promise(function (resolve, reject) {
+        var done = false, fails = 0;
+        list.forEach(function (id) {
+          callOne(id, q).then(function (r) { if (!done) { done = true; resolve(r); } })
+            .catch(function () { fails++; if (fails === list.length && !done) { done = true; reject(new Error('all')); } });
+        });
+      });
+    }
+    return callOne(chosen, q);
   }
   /* ---------- الواجهة ---------- */
+  function providerLabel(k) {
+    var m = MODELS.filter(function (x) { return x.k === k; })[0];
+    return m ? m.t.replace(' — بدون مفتاح', '') : k;
+  }
   function esc(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
   function view() {
     var st = settings();
@@ -299,6 +331,7 @@
       '<p class="note">بيرد من بيانات البرنامج الأول (أنواع، علف، أدوية، أسعار، مواسم)، ولو السؤال بره البيانات بيوسّع بموديل لما النت يبقى موجود — وبيوضّح مصدر كل جزء.</p>' +
       '<form id="askform"><label>سؤالك<input name="q" id="askq" maxlength="300" placeholder="مثال: كمية العلف لدورة ١٠٠٠ فرخة؟"></label>' +
       '<button class="btn">اسأل</button></form>' +
+      '<p class="note" id="askroute">سؤالك بيروح لـ<b>' + providerLabel(st.provider) + '</b>' + (st.provider === 'openrouter' ? ' بمفتاحك المحفوظ على الجهاز' : ' — مسار عام بدون مفتاح') + '. مفيش أي مسار تاني بياخد سؤالك من غير ما تدوس «جرّب مسار بديل».</p>' +
       '<div id="askout" aria-live="polite"></div>' +
       '<details><summary><b>إعدادات الموديل</b></summary><form id="asksettings">' +
         '<label>المزوّد<select name="provider">' + MODELS.map(function (m) { return '<option value="' + m.k + '"' + (st.provider === m.k ? ' selected' : '') + '>' + m.t + '</option>'; }).join('') + '</select></label>' +
@@ -324,6 +357,7 @@
       return;
     }
     if (direct) {
+      if (direct.stop) { out.innerHTML = block('من بيانات البرنامج', direct.html); return; }
       out.innerHTML = block('من بيانات البرنامج', direct.html) + (hits.length > 3 ? block('كمان من البرنامج', hits.slice(0, 3).map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('')) : '');
       return;
     }
@@ -337,14 +371,41 @@
       out.innerHTML = (hits.length ? block('من بيانات البرنامج', hits.map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('')) : '<p class="note">مفيش نت، والسؤال ده مش في بيانات البرنامج. جرّب تسأل عن الأنواع أو العلف أو الأدوية أو الأسعار.</p>');
       return;
     }
-    out.innerHTML = '<p class="note">بيفكر…</p>';
+    var st0 = settings();
+    out.innerHTML = '<p class="note">بيفكر… (بيروح لـ' + providerLabel(st0.provider) + ')</p>';
     callModel(q).then(function (r) {
       out.innerHTML = block('جواب من برّه البرنامج <span class="badge">' + (r.via === 'openrouter' ? 'OpenRouter' : r.via) + '</span>', '<p>' + esc(r.text).replace(/\n/g, '<br>') + '</p>', 'الجواب ده من موديل عام مش من بيانات التطبيق. أي جرعة أو سعر فيه لازم يتأكد مع الطبيب البيطري أو من السوق.') +
         (hits.length ? block('واللي في البرنامج', hits.slice(0, 3).map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('')) : '');
-    }).catch(function () {
+    }).catch(function (err) {
+      if (err && err.message === 'nokey') {
+        out.innerHTML = '<p class="note">اختارت OpenRouter من غير مفتاح. حط المفتاح في «إعدادات الموديل» أو غيّر المزوّد.</p>';
+        return;
+      }
       out.innerHTML = (hits.length ? block('أقرب حاجة في البرنامج', hits.map(function (x) { return '<div class="rowcard"><span>' + esc(x.d.t) + '</span><p class="marketstamp">' + esc(x.d.s) + '</p></div>'; }).join('')) : '') +
-        '<p class="note">مسارات النت مش متاحة دلوقتي (flm وKilo وFree.ai كلهم ما ردوش). التطبيق شغال من غير نت، والأسئلة اللي في بياناته بتتجاوب عادي.</p>';
+        '<p class="note">المسار المختار (' + providerLabel(settings().provider) + ') مش راد دلوقتي. التطبيق شغال من غير نت، والأسئلة اللي في بياناته بتتجاوب عادي.</p>' +
+        '<button type="button" class="btn sm ghost" data-askalt="1">جرّب مسار بديل</button>';
     });
   }
+  function runAlt(q) {
+    q = String(q || '').trim();
+    var out = document.getElementById('askout');
+    if (!out || !q) return;
+    out.innerHTML = '<p class="note">بيفكر… (مسارات بديلة، بموافقتك)</p>';
+    callModel(q, true).then(function (r) {
+      out.innerHTML = block('جواب من برّه البرنامج <span class="badge">' + r.via + '</span>', '<p>' + esc(r.text).replace(/\n/g, '<br>') + '</p>', 'جواب من موديل عام مش من بيانات التطبيق. أي جرعة أو سعر فيه لازم يتأكد مع الطبيب البيطري أو من السوق.');
+    }).catch(function () {
+      out.innerHTML = '<p class="note">المسارات البديلة ما ردتش كمان. جرّب تاني بعد شوية.</p>';
+    });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target && e.target.closest ? e.target.closest('[data-askalt]') : null;
+    if (b) { var q = document.getElementById('askq'); if (q) runAlt(q.value); }
+  });
+  var _save = saveSettings;
+  saveSettings = function (fd) {
+    _save(fd);
+    var r = document.getElementById('askroute'), st = settings();
+    if (r) r.innerHTML = 'سؤالك بيروح لـ<b>' + providerLabel(st.provider) + '</b>' + (st.provider === 'openrouter' ? ' بمفتاحك المحفوظ على الجهاز' : ' — مسار عام بدون مفتاح') + '. مفيش أي مسار تاني بياخد سؤالك من غير ما تدوس «جرّب مسار بديل».';
+  };
   window.ASK = { view: view, run: run, saveSettings: saveSettings, search: search, _g: function () { return AG; } };
 })();

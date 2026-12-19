@@ -1,4 +1,4 @@
-const CACHE = 'ae-mazra3a-cache-v5';
+const CACHE = 'ae-mazra3a-cache-v6';
 const INDEX = new URL('./index.html', self.registration.scope).href;
 const ASK = './ask.js';
 const MANIFEST = new URL('./manifest.webmanifest', self.registration.scope).href;
